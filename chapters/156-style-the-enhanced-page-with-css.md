@@ -2,7 +2,7 @@
 
 | Previous | Next |
 | --- | --- |
-| [Add JavaScript-Powered Features](155-add-javascript-powered-features.md) | [Use JavaScript with CSS Classes](157-use-javascript-with-css-classes.md) |
+| [Add JavaScript-Powered Features](155-add-javascript-powered-features.md) | [Understand the Browser Window](157-understand-the-browser-window.md) |
 
 Keep visual rules in CSS and let JavaScript update state through classes, attributes, and semantic markup. This makes styling reusable and keeps behavior code focused.
 
@@ -92,4 +92,4 @@ highlightToggle.addEventListener("click", () => {
 
 | Previous | Next |
 | --- | --- |
-| [Add JavaScript-Powered Features](155-add-javascript-powered-features.md) | [Use JavaScript with CSS Classes](157-use-javascript-with-css-classes.md) |
+| [Add JavaScript-Powered Features](155-add-javascript-powered-features.md) | [Understand the Browser Window](157-understand-the-browser-window.md) |
