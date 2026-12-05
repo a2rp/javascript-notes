@@ -1,4 +1,4 @@
-| [Previous: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) | [Next: Write JavaScript Instructions with Clear Syntax](005-write-javascript-instructions-with-clear-syntax.md) |
+| [Previous: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) | [Next: Write JavaScript with Clear Syntax](005-write-javascript-with-clear-syntax.md) |
 | --- | ---: |
 
 # 004 - Choose How JavaScript Reports Results
@@ -249,5 +249,5 @@ Create a study card with a title, three key facts, and a print button. The butto
 - `alert` interrupts interaction, while `console.log` is mainly useful during development.
 - `window.print` opens the browser's print dialog for the current page.
 
-| [Previous: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) | [Next: Write JavaScript Instructions with Clear Syntax](005-write-javascript-instructions-with-clear-syntax.md) |
+| [Previous: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) | [Next: Write JavaScript with Clear Syntax](005-write-javascript-with-clear-syntax.md) |
 | --- | ---: |
