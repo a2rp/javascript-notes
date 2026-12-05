@@ -1,4 +1,4 @@
-| [Previous: Move CPU Work to a Web Worker](234-move-cpu-work-to-a-web-worker.md) | [All chapter files](./) |
+| [Previous: Move CPU Work to a Web Worker](234-move-cpu-work-to-a-web-worker.md) | [Organize Code with JavaScript Modules](236-organize-code-with-javascript-modules.md) |
 | --- | ---: |
 
 # 235 - Use the Promise Reference
@@ -81,5 +81,5 @@ reportPromises([Promise.resolve("Saved"), Promise.reject(new Error("Offline"))])
 
 The result is `["Task 1: Saved", "Task 2 failed: Offline"]`.
 
-| [Previous: Move CPU Work to a Web Worker](234-move-cpu-work-to-a-web-worker.md) | [All chapter files](./) |
+| [Previous: Move CPU Work to a Web Worker](234-move-cpu-work-to-a-web-worker.md) | [Organize Code with JavaScript Modules](236-organize-code-with-javascript-modules.md) |
 | --- | ---: |
