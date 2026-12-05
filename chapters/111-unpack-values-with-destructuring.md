@@ -2,7 +2,7 @@
 
 | Previous | Next |
 | --- | --- |
-| [Convert Values Explicitly](110-convert-values-explicitly.md) | [Collect Remaining Values with Rest Parameters](112-collect-remaining-values-with-rest-parameters.md) |
+| [Convert Values Explicitly](110-convert-values-explicitly.md) | [Handle Runtime Errors with try and catch](112-handle-runtime-errors-with-try-and-catch.md) |
 
 Destructuring assigns values from arrays or properties from objects to variables. It keeps code concise when several related values are needed.
 
@@ -97,4 +97,4 @@ console.log(describeProduct({ name: "Mug", price: 8 }));
 
 | Previous | Next |
 | --- | --- |
-| [Convert Values Explicitly](110-convert-values-explicitly.md) | [Collect Remaining Values with Rest Parameters](112-collect-remaining-values-with-rest-parameters.md) |
+| [Convert Values Explicitly](110-convert-values-explicitly.md) | [Handle Runtime Errors with try and catch](112-handle-runtime-errors-with-try-and-catch.md) |
