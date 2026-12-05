@@ -1,4 +1,4 @@
-| [Previous: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) | [Next: Choose from Cases with JavaScript switch](019-choose-from-cases-with-javascript-switch.md) |
+| [Previous: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) | [Next: Choose a Value with the JavaScript Ternary Operator](019-choose-a-value-with-the-ternary-operator.md) |
 | --- | ---: |
 
 # 018 - Choose an Alternative with JavaScript else
@@ -234,5 +234,5 @@ Use an order value and a delivery region. Give free delivery only when the order
 - Give variables a value in every path before using them.
 - Use logical operators when one rule depends on multiple conditions.
 
-| [Previous: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) | [Next: Choose from Cases with JavaScript switch](019-choose-from-cases-with-javascript-switch.md) |
+| [Previous: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) | [Next: Choose a Value with the JavaScript Ternary Operator](019-choose-a-value-with-the-ternary-operator.md) |
 | --- | ---: |
