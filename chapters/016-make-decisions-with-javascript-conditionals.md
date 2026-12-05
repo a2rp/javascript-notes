@@ -1,4 +1,4 @@
-| [Previous: Compare Values with JavaScript Comparison Operators](015-compare-values-with-javascript-comparison-operators.md) | [Next: Understand JavaScript Boolean Values](017-understand-javascript-boolean-values.md) |
+| [Previous: Compare Values with JavaScript Comparison Operators](015-compare-values-with-javascript-comparison-operators.md) | [Next: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) |
 | --- | ---: |
 
 # 016 - Make Decisions with JavaScript Conditionals
@@ -304,5 +304,5 @@ Create a boolean that records whether a lesson is complete. Use a ternary expres
 - The ternary operator is a compact expression for choosing one of two values.
 - Keep conditions clear and use braces to make code blocks visible.
 
-| [Previous: Compare Values with JavaScript Comparison Operators](015-compare-values-with-javascript-comparison-operators.md) | [Next: Understand JavaScript Boolean Values](017-understand-javascript-boolean-values.md) |
+| [Previous: Compare Values with JavaScript Comparison Operators](015-compare-values-with-javascript-comparison-operators.md) | [Next: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) |
 | --- | ---: |
