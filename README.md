@@ -14,29 +14,6 @@ JavaScript is used to add behavior to web pages, build browser applications, wor
 
 Some later lessons cover browser APIs, external tools, or runtime features. Check the environment and feature support required by the lesson before running its example.
 
-## Course map
-
-| Chapters | Section |
-| --- | --- |
-| 001-028 | JavaScript foundations |
-| 029-039 | Strings and numbers |
-| 040-048 | Functions and timers |
-| 049-060 | Objects, scope, and runtime behavior |
-| 061-082 | Dates, arrays, sets, and maps |
-| 083-099 | Iteration, math, and regular expressions |
-| 100-130 | Types, errors, debugging, and code quality |
-| 131-156 | Projects, the DOM, and events |
-| 157-178 | Browser APIs, data, and storage |
-| 179-199 | Temporal date and time |
-| 200-222 | Functions and objects in depth |
-| 223-235 | Asynchronous JavaScript |
-| 236-244 | Modules and metaprogramming |
-| 245-254 | Binary data and DOM collections |
-| 255-260 | Browser graphics and data visualization |
-| 261-276 | Web requests and legacy browser tools |
-| 277-284 | Modern JavaScript and runtime tools |
-| 285-288 | Browser communication and platform APIs |
-
 ## All chapters
 
 ### JavaScript foundations
@@ -380,4 +357,3 @@ Some later lessons cover browser APIs, external tools, or runtime features. Chec
 - [Chapter 286 - Observe Changes in the DOM](chapters/286-observe-changes-in-the-dom.md)
 - [Chapter 287 - Build a Service Worker](chapters/287-build-a-service-worker.md)
 - [Chapter 288 - Manage JavaScript Memory](chapters/288-manage-javascript-memory.md)
-
