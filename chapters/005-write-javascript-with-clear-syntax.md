@@ -1,4 +1,4 @@
-| [Previous: Choose How JavaScript Reports Results](004-choose-how-javascript-reports-results.md) | [Next: Leave Useful Notes in JavaScript Code](006-leave-useful-notes-in-javascript-code.md) |
+| [Previous: Choose How JavaScript Reports Results](004-choose-how-javascript-reports-results.md) | [Next: Understand How JavaScript Runs Statements](006-understand-how-javascript-runs-statements.md) |
 | --- | ---: |
 
 # 005 - Write JavaScript with Clear Syntax
@@ -318,5 +318,5 @@ Store a product name, unit price, and quantity in variables. Calculate the subto
 - JavaScript is case-sensitive, and lower camel case is a common naming style.
 - Clear formatting, matching punctuation, and consistent semicolons make code easier to read.
 
-| [Previous: Choose How JavaScript Reports Results](004-choose-how-javascript-reports-results.md) | [Next: Leave Useful Notes in JavaScript Code](006-leave-useful-notes-in-javascript-code.md) |
+| [Previous: Choose How JavaScript Reports Results](004-choose-how-javascript-reports-results.md) | [Next: Understand How JavaScript Runs Statements](006-understand-how-javascript-runs-statements.md) |
 | --- | ---: |
