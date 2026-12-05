@@ -2,7 +2,7 @@
 
 | Previous | Next |
 | --- | --- |
-| [Validate Input with the Validation API](177-validate-input-with-the-validation-api.md) | [All chapter files](./) |
+| [Validate Input with the Validation API](177-validate-input-with-the-validation-api.md) | [Understand Temporal Date and Time](179-understand-temporal-date-and-time.md) |
 
 A Web Worker runs JavaScript on a background thread so CPU-heavy work does not block the page's main thread. The page and worker communicate by sending messages. A worker cannot directly use `window`, `document`, or DOM elements.
 
@@ -82,4 +82,4 @@ squareWorker.postMessage(9);
 
 | Previous | Next |
 | --- | --- |
-| [Validate Input with the Validation API](177-validate-input-with-the-validation-api.md) | [All chapter files](./) |
+| [Validate Input with the Validation API](177-validate-input-with-the-validation-api.md) | [Understand Temporal Date and Time](179-understand-temporal-date-and-time.md) |
