@@ -2,7 +2,7 @@
 
 | Previous | Next |
 | --- | --- |
-| [Use WeakMaps for Object Data](081-use-weakmaps-for-object-data.md) | [Work with JavaScript Numbers](083-work-with-javascript-numbers.md) |
+| [Use WeakMaps for Object Data](081-use-weakmaps-for-object-data.md) | [Control Repeated Work with JavaScript Loops](083-control-repeated-work-with-javascript-loops.md) |
 
 Map collections associate keys with values. WeakMap provides similar lookups for object keys without iteration.
 
@@ -81,4 +81,4 @@ console.log(visits.size); // 3
 
 | Previous | Next |
 | --- | --- |
-| [Use WeakMaps for Object Data](081-use-weakmaps-for-object-data.md) | [Work with JavaScript Numbers](083-work-with-javascript-numbers.md) |
+| [Use WeakMaps for Object Data](081-use-weakmaps-for-object-data.md) | [Control Repeated Work with JavaScript Loops](083-control-repeated-work-with-javascript-loops.md) |
