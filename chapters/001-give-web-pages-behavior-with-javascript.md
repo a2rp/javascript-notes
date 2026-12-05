@@ -1,4 +1,4 @@
-| [All chapters](./) | [Next: Add JavaScript to a Web Page](002-add-javascript-to-a-web-page.md) |
+| [All chapters](./) | [Next: Make Web Pages Respond with JavaScript](002-make-web-pages-respond-with-javascript.md) |
 | --- | ---: |
 
 # 001 - Give Web Pages Behavior with JavaScript
@@ -161,5 +161,5 @@ Build a small page with a title, short description, and one interactive control.
 - Use a separate script file with defer for a simple beginner page.
 - Use textContent when inserting plain text into the document.
 
-| [All chapters](./) | [Next: Add JavaScript to a Web Page](002-add-javascript-to-a-web-page.md) |
+| [All chapters](./) | [Next: Make Web Pages Respond with JavaScript](002-make-web-pages-respond-with-javascript.md) |
 | --- | ---: |
