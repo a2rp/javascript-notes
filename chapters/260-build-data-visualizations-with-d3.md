@@ -1,4 +1,4 @@
-| [Previous: Display Data with Google Charts](259-display-data-with-google-charts.md) | [All chapter files](./) |
+| [Previous: Display Data with Google Charts](259-display-data-with-google-charts.md) | [Next: Exchange Data with AJAX](261-exchange-data-with-ajax.md) |
 | --- | ---: |
 
 # 260 - Build Data Visualizations with D3
@@ -107,5 +107,5 @@ row.append("text")
 
 Each data record creates one group with a label and a bar whose length reflects its value.
 
-| [Previous: Display Data with Google Charts](259-display-data-with-google-charts.md) | [All chapter files](./) |
+| [Previous: Display Data with Google Charts](259-display-data-with-google-charts.md) | [Next: Exchange Data with AJAX](261-exchange-data-with-ajax.md) |
 | --- | ---: |
