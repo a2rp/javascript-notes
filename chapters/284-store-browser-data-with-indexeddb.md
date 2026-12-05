@@ -1,4 +1,4 @@
-| [Previous: Use Testing and Code Quality Tools](283-use-testing-and-code-quality-tools.md) | [Next: Communicate with WebSockets](285-communicate-with-websockets.md) |
+| [Previous: Use Testing and Code Quality Tools](283-use-testing-and-code-quality-tools.md) | [Next: Communicate with WebSockets and Server-Sent Events](285-communicate-with-websockets-and-server-sent-events.md) |
 | --- | ---: |
 
 # 284 - Store Browser Data with IndexedDB
@@ -156,5 +156,5 @@ function addNote(database, title) {
 
 The transaction's `complete` event confirms that the write group committed. Its `abort` event reports that the group did not commit.
 
-| [Previous: Use Testing and Code Quality Tools](283-use-testing-and-code-quality-tools.md) | [Next: Communicate with WebSockets](285-communicate-with-websockets.md) |
+| [Previous: Use Testing and Code Quality Tools](283-use-testing-and-code-quality-tools.md) | [Next: Communicate with WebSockets and Server-Sent Events](285-communicate-with-websockets-and-server-sent-events.md) |
 | --- | ---: |
