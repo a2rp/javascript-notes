@@ -1,4 +1,4 @@
-| [Previous: Give Web Pages Behavior with JavaScript](001-give-web-pages-behavior-with-javascript.md) | [All chapters](./) |
+| [Previous: Give Web Pages Behavior with JavaScript](001-give-web-pages-behavior-with-javascript.md) | [Next: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) |
 | --- | ---: |
 
 # 002 - Make Web Pages Respond with JavaScript
@@ -282,5 +282,5 @@ Create a form that asks for a person's name and favorite topic. On submission, p
 - Event listeners connect a user action to a function.
 - JavaScript can calculate values and validate input, while important data still needs server-side validation.
 
-| [Previous: Give Web Pages Behavior with JavaScript](001-give-web-pages-behavior-with-javascript.md) | [All chapters](./) |
+| [Previous: Give Web Pages Behavior with JavaScript](001-give-web-pages-behavior-with-javascript.md) | [Next: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) |
 | --- | ---: |
