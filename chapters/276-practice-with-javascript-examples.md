@@ -1,4 +1,4 @@
-| [Previous: Understand JSONP](275-understand-jsonp.md) | [All chapter files](./) |
+| [Previous: Understand JSONP](275-understand-jsonp.md) | [Next: Format Values for Locales with Intl](277-format-values-for-locales-with-intl.md) |
 | --- | ---: |
 
 # 276 - Practice with JavaScript Examples
@@ -101,5 +101,5 @@ async function renderTasks() {
 
 The function creates elements safely and handles success, empty data, and request failure.
 
-| [Previous: Understand JSONP](275-understand-jsonp.md) | [All chapter files](./) |
+| [Previous: Understand JSONP](275-understand-jsonp.md) | [Next: Format Values for Locales with Intl](277-format-values-for-locales-with-intl.md) |
 | --- | ---: |
