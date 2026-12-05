@@ -1,4 +1,4 @@
-﻿| [Previous: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) | [All chapter files](./) |
+| [Previous: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) | [Learn the Asynchronous JavaScript Path](223-learn-the-asynchronous-javascript-path.md) |
 | --- | ---: |
 
 # 222 - Use Static Class Methods
@@ -106,5 +106,5 @@ console.log(Counter.create(7).value);
 The outputs are `0` and `7`.
 
 
-| [Previous: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) | [All chapter files](./) |
+| [Previous: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) | [Learn the Asynchronous JavaScript Path](223-learn-the-asynchronous-javascript-path.md) |
 | --- | ---: |
