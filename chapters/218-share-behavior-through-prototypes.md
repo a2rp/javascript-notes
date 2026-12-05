@@ -90,3 +90,7 @@ console.log(first.kind(), second.kind());
 ~~~
 
 The results are `image` and `audio`.
+
+
+| [Previous: Protect Objects from Changes](217-protect-objects-from-changes.md) | [Next: Review the JavaScript Object Reference](219-review-javascript-object-reference.md) |
+| --- | ---: |

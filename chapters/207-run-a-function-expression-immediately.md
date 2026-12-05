@@ -77,3 +77,7 @@ Create an IIFE that receives two scores and prints their total:
 ~~~
 
 The result is `42`.
+
+
+| [Previous: Create a Bound Function with bind](206-create-a-bound-function-with-bind.md) | [Next: Keep Private State with Closures](208-keep-private-state-with-closures.md) |
+| --- | ---: |

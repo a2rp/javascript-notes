@@ -76,3 +76,7 @@ console.log(Object.isFrozen(updated));
 ~~~
 
 The outputs are `["theme", "compact"]` and `true`.
+
+
+| [Previous: Share Behavior Through Prototypes](218-share-behavior-through-prototypes.md) | [Next: Build Objects with Classes](220-build-objects-with-classes.md) |
+| --- | ---: |

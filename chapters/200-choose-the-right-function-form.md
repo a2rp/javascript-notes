@@ -105,3 +105,7 @@ console.log(reportReady("All checks passed"));
 ~~~
 
 The result is `Ready - All checks passed`.
+
+
+| [Previous: Review the Temporal API](199-review-the-temporal-api.md) | [Next: Define Functions for Clear Reuse](201-define-functions-for-clear-reuse.md) |
+| --- | ---: |

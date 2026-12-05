@@ -87,3 +87,7 @@ console.log(finalSettings);
 ~~~
 
 The result is `{ theme: "dark", density: "comfortable" }`.
+
+
+| [Previous: Add Controlled Access with Getters and Setters](215-add-controlled-access-with-getters-and-setters.md) | [Next: Protect Objects from Changes](217-protect-objects-from-changes.md) |
+| --- | ---: |

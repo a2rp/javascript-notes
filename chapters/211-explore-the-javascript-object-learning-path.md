@@ -87,3 +87,7 @@ Object.preventExtensions(lesson);
 ~~~
 
 The summary is `Objects takes 12 minutes`; the object can no longer gain new properties.
+
+
+| [Previous: Check Your Advanced Function Skills](210-check-your-advanced-function-skills.md) | [Next: Define Objects to Describe Data](212-define-objects-to-describe-data.md) |
+| --- | ---: |

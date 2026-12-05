@@ -97,3 +97,7 @@ console.log(callback());
 ~~~
 
 The result is `42`.
+
+
+| [Previous: Define Objects to Describe Data](212-define-objects-to-describe-data.md) | [Next: Iterate Over Object Properties](214-iterate-over-object-properties.md) |
+| --- | ---: |

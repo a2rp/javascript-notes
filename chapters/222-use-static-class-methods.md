@@ -104,3 +104,7 @@ console.log(Counter.create(7).value);
 ~~~
 
 The outputs are `0` and `7`.
+
+
+| [Previous: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) | [All chapter files](./) |
+| --- | ---: |

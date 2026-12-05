@@ -106,3 +106,7 @@ console.log(item.getQuantity());
 ~~~
 
 The result is `7`, and the private variable cannot be set directly.
+
+
+| [Previous: Run a Function Expression Immediately](207-run-a-function-expression-immediately.md) | [Next: Use Function References Effectively](209-use-function-references-effectively.md) |
+| --- | ---: |

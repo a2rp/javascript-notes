@@ -84,3 +84,7 @@ console.log(shippingCost.call(heavyOrder, 4));
 ~~~
 
 The results are `8` and `20`.
+
+
+| [Previous: Understand this Inside Functions](203-understand-this-inside-functions.md) | [Next: Set a Function Receiver with apply](205-set-a-function-receiver-with-apply.md) |
+| --- | ---: |

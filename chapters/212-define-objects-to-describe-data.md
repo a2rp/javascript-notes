@@ -114,3 +114,7 @@ console.log(request.review());
 ~~~
 
 The result is `Homepage copy is under review`.
+
+
+| [Previous: Explore the JavaScript Object Learning Path](211-explore-the-javascript-object-learning-path.md) | [Next: Understand this in Object Methods](213-understand-this-in-object-methods.md) |
+| --- | ---: |

@@ -109,3 +109,7 @@ checkQuantity(3, (value) => console.log(`Accepted ${value}`), () => console.log(
 ~~~
 
 The valid callback receives `3` and prints `Accepted 3`.
+
+
+| [Previous: Define Functions for Clear Reuse](201-define-functions-for-clear-reuse.md) | [Next: Understand this Inside Functions](203-understand-this-inside-functions.md) |
+| --- | ---: |

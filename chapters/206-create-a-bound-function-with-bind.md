@@ -91,3 +91,7 @@ advanceByFive();
 ~~~
 
 The result is `5`.
+
+
+| [Previous: Set a Function Receiver with apply](205-set-a-function-receiver-with-apply.md) | [Next: Run a Function Expression Immediately](207-run-a-function-expression-immediately.md) |
+| --- | ---: |

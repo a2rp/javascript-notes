@@ -2,7 +2,7 @@
 
 | Previous | Next |
 | --- | --- |
-| [Understand Temporal Standards](198-understand-temporal-standards.md) | [All chapter files](./) |
+| [Understand Temporal Standards](198-understand-temporal-standards.md) | [Choose the Right Function Form](200-choose-the-right-function-form.md) |
 
 Use this quick reference to choose a Temporal type, recognize common methods, and keep time values clear.
 

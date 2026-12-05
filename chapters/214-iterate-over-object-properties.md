@@ -78,3 +78,7 @@ console.log(describeFields({ mode: "quiet", retries: 2 }));
 ~~~
 
 The result is `["mode = quiet", "retries = 2"]`.
+
+
+| [Previous: Understand this in Object Methods](213-understand-this-in-object-methods.md) | [Next: Add Controlled Access with Getters and Setters](215-add-controlled-access-with-getters-and-setters.md) |
+| --- | ---: |

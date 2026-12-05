@@ -103,3 +103,7 @@ console.log(reading.celsius);
 ~~~
 
 The result is `21`; the invalid assignment is ignored.
+
+
+| [Previous: Iterate Over Object Properties](214-iterate-over-object-properties.md) | [Next: Copy and Update Objects Safely](216-copy-and-update-objects-safely.md) |
+| --- | ---: |

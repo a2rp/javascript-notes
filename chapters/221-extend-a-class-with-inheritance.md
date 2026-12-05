@@ -112,3 +112,7 @@ console.log(new WarningNotice("Low storage").format());
 ~~~
 
 The result is `Warning: Low storage`.
+
+
+| [Previous: Build Objects with Classes](220-build-objects-with-classes.md) | [Next: Use Static Class Methods](222-use-static-class-methods.md) |
+| --- | ---: |

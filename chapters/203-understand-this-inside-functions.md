@@ -107,3 +107,7 @@ notifier.sendLater();
 ~~~
 
 The arrow callback retains the method call's receiver and prints `Build complete`.
+
+
+| [Previous: Pass Callbacks to Control Work](202-pass-callbacks-to-control-work.md) | [Next: Set a Function Receiver with call](204-set-a-function-receiver-with-call.md) |
+| --- | ---: |
