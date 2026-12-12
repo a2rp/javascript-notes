@@ -111,3 +111,6 @@ async function run() {
 | Previous | Next |
 | --- | --- |
 | [Read Common JavaScript Error Messages](119-read-common-javascript-error-messages.md) | [Use an Asynchronous Debugging Checklist](121-use-an-asynchronous-debugging-checklist.md) |
+## References
+
+- [Chrome DevTools async debugging](https://developer.chrome.com/docs/devtools/javascript/)

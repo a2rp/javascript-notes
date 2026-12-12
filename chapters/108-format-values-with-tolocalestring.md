@@ -81,3 +81,6 @@ Keep numeric values as numbers for calculations. Format them only when presentin
 | Previous | Next |
 | --- | --- |
 | [Convert Values with toString](107-convert-values-with-tostring.md) | [Understand JavaScript Type Coercion](109-understand-javascript-type-coercion.md) |
+## References
+
+- [Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)

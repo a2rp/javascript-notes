@@ -87,3 +87,6 @@ console.log(sumPositive([5, -2, 8])); // 13
 | Previous | Next |
 | --- | --- |
 | [Use the Browser Console to Debug](117-use-the-browser-console-to-debug.md) | [Read Common JavaScript Error Messages](119-read-common-javascript-error-messages.md) |
+## References
+
+- [Sources panel: Debug JavaScript](https://developer.chrome.com/docs/devtools/javascript/breakpoints/)

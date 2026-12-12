@@ -119,3 +119,6 @@ try {
 | Previous | Next |
 | --- | --- |
 | [Detect Silent JavaScript Errors](113-detect-silent-javascript-errors.md) | [Inspect JavaScript Error Objects](115-inspect-javascript-error-objects.md) |
+## References
+
+- [throw statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw)

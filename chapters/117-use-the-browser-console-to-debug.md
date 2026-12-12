@@ -90,3 +90,6 @@ console.log("Order total:", rows.reduce((sum, line) => sum + line.total, 0));
 | Previous | Next |
 | --- | --- |
 | [Debug JavaScript Systematically](116-debug-javascript-systematically.md) | [Pause Code with Breakpoints](118-pause-code-with-breakpoints.md) |
+## References
+
+- [Console API](https://developer.mozilla.org/en-US/docs/Web/API/Console)

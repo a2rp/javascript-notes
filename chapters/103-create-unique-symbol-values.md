@@ -72,3 +72,6 @@ Symbol keys are not truly private. They mainly reduce accidental naming collisio
 | Previous | Next |
 | --- | --- |
 | [Work with JavaScript Objects](102-work-with-javascript-objects.md) | [Check Values with the typeof Operator](104-check-values-with-the-typeof-operator.md) |
+## References
+
+- [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)

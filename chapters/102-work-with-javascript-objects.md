@@ -95,3 +95,6 @@ console.log(book.summary());
 | Previous | Next |
 | --- | --- |
 | [Recognize JavaScript Primitive Values](101-recognize-javascript-primitive-values.md) | [Create Unique Symbol Values](103-create-unique-symbol-values.md) |
+## References
+
+- [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)

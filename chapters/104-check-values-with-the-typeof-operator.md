@@ -70,3 +70,6 @@ console.log(describeType(3)); // number
 | Previous | Next |
 | --- | --- |
 | [Create Unique Symbol Values](103-create-unique-symbol-values.md) | [Understand Undefined Values](105-understand-undefined-values.md) |
+## References
+
+- [typeof operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof)

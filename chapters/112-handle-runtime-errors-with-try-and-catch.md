@@ -143,3 +143,6 @@ The first call returns the profile. The second returns a readable error result i
 | Previous | Next |
 | --- | --- |
 | [Unpack Values with Destructuring](111-unpack-values-with-destructuring.md) | [Notice Silent JavaScript Errors](113-notice-silent-javascript-errors.md) |
+## References
+
+- [try...catch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)

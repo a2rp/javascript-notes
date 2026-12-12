@@ -89,3 +89,6 @@ console.log(sumRecords([{ value: 3 }, { value: 7 }])); // 10
 | Previous | Next |
 | --- | --- |
 | [Debug Asynchronous JavaScript](120-debug-asynchronous-javascript.md) | [Choose Clear JavaScript Naming Conventions](122-choose-clear-javascript-naming-conventions.md) |
+## References
+
+- [Debugging JavaScript](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript)

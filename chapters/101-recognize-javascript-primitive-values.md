@@ -73,3 +73,6 @@ for (const value of values) {
 | Previous | Next |
 | --- | --- |
 | [Understand JavaScript Data Types](100-understand-javascript-data-types.md) | [Work with JavaScript Objects](102-work-with-javascript-objects.md) |
+## References
+
+- [Primitive](https://developer.mozilla.org/en-US/docs/Glossary/Primitive)

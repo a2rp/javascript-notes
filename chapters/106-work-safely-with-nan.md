@@ -80,3 +80,6 @@ console.log(divide("12", "zero")); // Invalid number
 | Previous | Next |
 | --- | --- |
 | [Understand Undefined Values](105-understand-undefined-values.md) | [Convert Values with toString](107-convert-values-with-tostring.md) |
+## References
+
+- [NaN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN)

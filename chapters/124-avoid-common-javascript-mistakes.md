@@ -130,3 +130,6 @@ console.log(calculateLineTotal("4.5", "three")); // error result
 | Previous | Next |
 | --- | --- |
 | [Write Maintainable JavaScript](123-write-maintainable-javascript.md) | [Improve JavaScript Performance Thoughtfully](125-improve-javascript-performance-thoughtfully.md) |
+## References
+
+- [JavaScript error reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors)

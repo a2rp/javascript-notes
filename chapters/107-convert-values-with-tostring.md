@@ -79,3 +79,6 @@ console.log(String(temperature)); // 21°C
 | Previous | Next |
 | --- | --- |
 | [Work Safely with NaN](106-work-safely-with-nan.md) | [Format Values with toLocaleString](108-format-values-with-tolocalestring.md) |
+## References
+
+- [Object.prototype.toString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/toString)

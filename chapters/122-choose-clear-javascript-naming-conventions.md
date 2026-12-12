@@ -88,3 +88,6 @@ console.log(calculateInvoiceTotal(unitPrice, itemQuantity, taxRate)); // 22.68
 | Previous | Next |
 | --- | --- |
 | [Use an Asynchronous Debugging Checklist](121-use-an-asynchronous-debugging-checklist.md) | [Write Maintainable JavaScript](123-write-maintainable-javascript.md) |
+## References
+
+- [JavaScript naming conventions](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Code_style_guide/JavaScript)

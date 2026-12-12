@@ -111,3 +111,6 @@ console.log(parseAge("twenty")); // { error: ... }
 | Previous | Next |
 | --- | --- |
 | [Handle Runtime Errors with try and catch](112-handle-runtime-errors-with-try-and-catch.md) | [Throw and Catch Custom Errors](114-throw-and-catch-custom-errors.md) |
+## References
+
+- [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)

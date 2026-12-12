@@ -85,3 +85,6 @@ The empty string is checked separately because converting it with `Number()` wou
 | Previous | Next |
 | --- | --- |
 | [Understand JavaScript Type Coercion](109-understand-javascript-type-coercion.md) | [Unpack Values with Destructuring](111-unpack-values-with-destructuring.md) |
+## References
+
+- [Type conversions](https://developer.mozilla.org/en-US/docs/Glossary/Type_Conversion)

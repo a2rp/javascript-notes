@@ -125,3 +125,6 @@ try {
 | Previous | Next |
 | --- | --- |
 | [Throw and Catch Custom Errors](114-throw-and-catch-custom-errors.md) | [Find Bugs with JavaScript Debugging](116-find-bugs-with-javascript-debugging.md) |
+## References
+
+- [Error objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)

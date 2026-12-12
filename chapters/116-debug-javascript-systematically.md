@@ -97,3 +97,6 @@ console.log(calculateLineTotal(12, 3)); // 36
 | Previous | Next |
 | --- | --- |
 | [Inspect JavaScript Error Objects](115-inspect-javascript-error-objects.md) | [Use the Browser Console to Debug](117-use-the-browser-console-to-debug.md) |
+## References
+
+- [JavaScript debugging](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript)

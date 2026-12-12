@@ -101,3 +101,6 @@ console.log(parseJsonResult("not json"));
 | Previous | Next |
 | --- | --- |
 | [Choose Clear JavaScript Naming Conventions](122-choose-clear-javascript-naming-conventions.md) | [Avoid Common JavaScript Mistakes](124-avoid-common-javascript-mistakes.md) |
+## References
+
+- [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)

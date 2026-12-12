@@ -113,3 +113,6 @@ console.log(`Rendered in ${elapsed.toFixed(2)} ms`);
 | Previous | Next |
 | --- | --- |
 | [Avoid Common JavaScript Mistakes](124-avoid-common-javascript-mistakes.md) | [Find JavaScript Features in the Alphabetic Reference](126-find-javascript-features-in-the-alphabetic-reference.md) |
+## References
+
+- [JavaScript performance](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/JavaScript)

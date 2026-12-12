@@ -87,3 +87,6 @@ The nullish coalescing operator preserves `0`, unlike `value || 20`.
 | Previous | Next |
 | --- | --- |
 | [Format Values with toLocaleString](108-format-values-with-tolocalestring.md) | [Convert Values Explicitly](110-convert-values-explicitly.md) |
+## References
+
+- [Type coercion](https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion)

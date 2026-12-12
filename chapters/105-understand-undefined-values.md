@@ -80,3 +80,6 @@ console.log(labelOrDefault(0)); // 0
 | Previous | Next |
 | --- | --- |
 | [Check Values with the typeof Operator](104-check-values-with-the-typeof-operator.md) | [Work Safely with NaN](106-work-safely-with-nan.md) |
+## References
+
+- [undefined](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined)

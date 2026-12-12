@@ -98,3 +98,6 @@ console.log(describeProduct({ name: "Mug", price: 8 }));
 | Previous | Next |
 | --- | --- |
 | [Convert Values Explicitly](110-convert-values-explicitly.md) | [Handle Runtime Errors with try and catch](112-handle-runtime-errors-with-try-and-catch.md) |
+## References
+
+- [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring)

@@ -102,3 +102,6 @@ console.log(describeOrder({ quantity: "3", price: "4" })); // Guest: 12
 | Previous | Next |
 | --- | --- |
 | [Pause Code with Breakpoints](118-pause-code-with-breakpoints.md) | [Debug Asynchronous JavaScript](120-debug-asynchronous-javascript.md) |
+## References
+
+- [JavaScript error reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors)
