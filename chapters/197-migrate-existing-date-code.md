@@ -61,3 +61,6 @@ console.log(displayInTokyo);
 | Previous | Next |
 | --- | --- |
 | [Avoid Common Temporal Mistakes](196-avoid-common-temporal-mistakes.md) | [Understand Temporal Standards](198-understand-temporal-standards.md) |
+## References
+
+- [Temporal cookbook: converting from Date](https://tc39.es/proposal-temporal/docs/cookbook.html)

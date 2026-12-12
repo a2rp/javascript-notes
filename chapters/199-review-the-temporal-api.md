@@ -67,3 +67,6 @@ console.log(`Deadline: ${finalDeadline.toLocaleString("en-GB", { dateStyle: "lon
 | Previous | Next |
 | --- | --- |
 | [Understand Temporal Standards](198-understand-temporal-standards.md) | [All chapter files](./) |
+## References
+
+- [Temporal API documentation](https://tc39.es/proposal-temporal/docs/)

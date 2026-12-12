@@ -59,3 +59,6 @@ console.log(zonedClass.toInstant().toString());
 | Previous | Next |
 | --- | --- |
 | [Compare Temporal Values](193-compare-temporal-values.md) | [Format Temporal Values](195-format-temporal-values.md) |
+## References
+
+- [Temporal conversions](https://tc39.es/proposal-temporal/docs/cookbook.html)

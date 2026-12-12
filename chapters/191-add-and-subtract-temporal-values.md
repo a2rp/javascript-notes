@@ -60,3 +60,6 @@ console.log(`Revised: ${revisedDue}`);
 | Previous | Next |
 | --- | --- |
 | [Read the Current Time with Temporal.Now](190-read-the-current-time-with-temporal-now.md) | [Find Differences Between Dates and Times](192-find-differences-between-dates-and-times.md) |
+## References
+
+- [Temporal arithmetic cookbook](https://tc39.es/proposal-temporal/docs/cookbook.html)

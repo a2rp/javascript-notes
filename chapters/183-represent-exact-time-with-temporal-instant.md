@@ -58,3 +58,6 @@ console.log(`Tokyo: ${tokyoDelivery.toString()}`);
 | Previous | Next |
 | --- | --- |
 | [Measure Time with Temporal Duration](182-measure-time-with-temporal-duration.md) | [Combine Date and Clock Time](184-combine-date-and-clock-time.md) |
+## References
+
+- [Temporal.Instant](https://tc39.es/proposal-temporal/docs/instant.html)

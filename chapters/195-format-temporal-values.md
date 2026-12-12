@@ -59,3 +59,6 @@ console.log(`For data: ${machineValue}`);
 | Previous | Next |
 | --- | --- |
 | [Convert Between Temporal Types](194-convert-between-temporal-types.md) | [Avoid Common Temporal Mistakes](196-avoid-common-temporal-mistakes.md) |
+## References
+
+- [Temporal string formatting](https://tc39.es/proposal-temporal/docs/strings.html)

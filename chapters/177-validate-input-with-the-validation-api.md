@@ -77,3 +77,6 @@ document.querySelector("#submit-score").addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Store Browser Data with Web Storage](176-store-browser-data-with-web-storage.md) | [Run Background Work with Web Workers](178-run-background-work-with-web-workers.md) |
+## References
+
+- [Constraint validation API](https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation)

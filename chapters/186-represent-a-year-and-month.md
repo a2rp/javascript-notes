@@ -52,3 +52,6 @@ console.log(`Next: ${nextReportMonth}`);
 | Previous | Next |
 | --- | --- |
 | [Work with Calendar Dates](185-work-with-calendar-dates.md) | [Represent a Month and Day](187-represent-a-month-and-day.md) |
+## References
+
+- [Temporal.PlainYearMonth](https://tc39.es/proposal-temporal/docs/plainyearmonth.html)

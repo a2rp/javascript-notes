@@ -50,3 +50,6 @@ console.log(celebrationIn2027.toString()); // 2027-08-14
 | Previous | Next |
 | --- | --- |
 | [Represent a Year and Month](186-represent-a-year-and-month.md) | [Work with Clock Times](188-work-with-clock-times.md) |
+## References
+
+- [Temporal.PlainMonthDay](https://tc39.es/proposal-temporal/docs/plainmonthday.html)

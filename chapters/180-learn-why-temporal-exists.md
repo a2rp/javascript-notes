@@ -54,3 +54,6 @@ console.log(eventInstant.toString());
 | Previous | Next |
 | --- | --- |
 | [Understand Temporal Date and Time](179-understand-temporal-date-and-time.md) | [Compare Temporal with Date](181-compare-temporal-with-date.md) |
+## References
+
+- [Temporal proposal overview](https://tc39.es/proposal-temporal/)

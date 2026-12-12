@@ -57,3 +57,6 @@ console.log(`24 hours later: ${exactlyOneDayLater.toString()}`);
 | Previous | Next |
 | --- | --- |
 | [Format Temporal Values](195-format-temporal-values.md) | [Migrate Existing Date Code](197-migrate-existing-date-code.md) |
+## References
+
+- [Temporal documentation: common date-time concepts](https://tc39.es/proposal-temporal/docs/)

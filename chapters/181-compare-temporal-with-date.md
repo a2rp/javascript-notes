@@ -55,3 +55,6 @@ console.log(kolkataTime.toString());
 | Previous | Next |
 | --- | --- |
 | [Learn Why Temporal Exists](180-learn-why-temporal-exists.md) | [Measure Time with Temporal Duration](182-measure-time-with-temporal-duration.md) |
+## References
+
+- [Temporal and legacy Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal)

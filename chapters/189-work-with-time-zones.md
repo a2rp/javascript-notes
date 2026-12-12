@@ -59,3 +59,6 @@ console.log(`Kolkata: ${kolkataTime.toString()}`);
 | Previous | Next |
 | --- | --- |
 | [Work with Clock Times](188-work-with-clock-times.md) | [Read the Current Time with Temporal.Now](190-read-the-current-time-with-temporal-now.md) |
+## References
+
+- [Temporal.ZonedDateTime](https://tc39.es/proposal-temporal/docs/zoneddatetime.html)

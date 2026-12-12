@@ -51,3 +51,6 @@ console.log(`${gap.months} months and ${gap.days} days`);
 | Previous | Next |
 | --- | --- |
 | [Add and Subtract Temporal Values](191-add-and-subtract-temporal-values.md) | [Compare Temporal Values](193-compare-temporal-values.md) |
+## References
+
+- [Temporal.Duration and date differences](https://tc39.es/proposal-temporal/docs/duration.html)

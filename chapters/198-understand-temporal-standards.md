@@ -49,3 +49,6 @@ console.log(regionalEvent.timeZoneId); // Asia/Kolkata
 | Previous | Next |
 | --- | --- |
 | [Migrate Existing Date Code](197-migrate-existing-date-code.md) | [Review the Temporal API](199-review-the-temporal-api.md) |
+## References
+
+- [TC39 Temporal proposal](https://github.com/tc39/proposal-temporal)

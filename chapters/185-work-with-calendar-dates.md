@@ -61,3 +61,6 @@ console.log(reviewDate.toString()); // 2027-03-25
 | Previous | Next |
 | --- | --- |
 | [Combine Date and Clock Time](184-combine-date-and-clock-time.md) | [Represent a Year and Month](186-represent-a-year-and-month.md) |
+## References
+
+- [Temporal.PlainDate](https://tc39.es/proposal-temporal/docs/plaindate.html)

@@ -59,3 +59,6 @@ console.log(`Kolkata: ${localNow.toString()}`);
 | Previous | Next |
 | --- | --- |
 | [Work with Time Zones](189-work-with-time-zones.md) | [Add and Subtract Temporal Values](191-add-and-subtract-temporal-values.md) |
+## References
+
+- [Temporal.Now](https://tc39.es/proposal-temporal/docs/now.html)

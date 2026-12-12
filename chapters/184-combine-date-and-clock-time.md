@@ -62,3 +62,6 @@ console.log(`End: ${end}`);
 | Previous | Next |
 | --- | --- |
 | [Represent Exact Time with Temporal.Instant](183-represent-exact-time-with-temporal-instant.md) | [Work with Calendar Dates](185-work-with-calendar-dates.md) |
+## References
+
+- [Temporal.PlainDateTime](https://tc39.es/proposal-temporal/docs/plaindatetime.html)

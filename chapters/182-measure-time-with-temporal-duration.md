@@ -51,3 +51,6 @@ console.log(lesson.toString());
 | Previous | Next |
 | --- | --- |
 | [Compare Temporal with Date](181-compare-temporal-with-date.md) | [Represent Exact Time with Temporal Instant](183-represent-exact-time-with-temporal-instant.md) |
+## References
+
+- [Temporal.Duration](https://tc39.es/proposal-temporal/docs/duration.html)

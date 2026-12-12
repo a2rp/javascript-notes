@@ -93,3 +93,6 @@ themeButton.addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Handle Mouse, Pen, and Touch with Pointer Events](175-handle-mouse-pen-and-touch-with-pointer-events.md) | [Validate Input with the Validation API](177-validate-input-with-the-validation-api.md) |
+## References
+
+- [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)

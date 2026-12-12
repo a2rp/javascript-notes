@@ -1,4 +1,4 @@
-﻿| [Previous: Review the Temporal API](199-review-the-temporal-api.md) | [Next: Define Functions for Clear Reuse](201-define-functions-for-clear-reuse.md) |
+| [Previous: Review the Temporal API](199-review-the-temporal-api.md) | [Next: Define Functions for Clear Reuse](201-define-functions-for-clear-reuse.md) |
 | --- | ---: |
 
 # 200 - Choose the Right Function Form
@@ -109,3 +109,6 @@ The result is `Ready - All checks passed`.
 
 | [Previous: Review the Temporal API](199-review-the-temporal-api.md) | [Next: Define Functions for Clear Reuse](201-define-functions-for-clear-reuse.md) |
 | --- | ---: |
+## References
+
+- [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)

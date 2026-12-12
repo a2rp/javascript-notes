@@ -57,3 +57,6 @@ console.log(Temporal.PlainTime.compare(afterSetup, appointment) > 0);
 | Previous | Next |
 | --- | --- |
 | [Represent a Month and Day](187-represent-a-month-and-day.md) | [Work with Time Zones](189-work-with-time-zones.md) |
+## References
+
+- [Temporal.PlainTime](https://tc39.es/proposal-temporal/docs/plaintime.html)

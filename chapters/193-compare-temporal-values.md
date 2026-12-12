@@ -58,3 +58,6 @@ console.log(events.map((event) => event.toString()));
 | Previous | Next |
 | --- | --- |
 | [Find Differences Between Dates and Times](192-find-differences-between-dates-and-times.md) | [Convert Between Temporal Types](194-convert-between-temporal-types.md) |
+## References
+
+- [Temporal comparison methods](https://tc39.es/proposal-temporal/docs/)

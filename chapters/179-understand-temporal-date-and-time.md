@@ -60,3 +60,6 @@ console.log(`Appointment: ${date} at ${start} for ${length}`);
 | Previous | Next |
 | --- | --- |
 | [Run Background Work with Web Workers](178-run-background-work-with-web-workers.md) | [Learn Why Temporal Exists](180-learn-why-temporal-exists.md) |
+## References
+
+- [Temporal documentation](https://tc39.es/proposal-temporal/docs/)
