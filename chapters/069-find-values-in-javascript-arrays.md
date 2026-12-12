@@ -116,3 +116,6 @@ console.log(available.title); // Bright Logic
 | Previous | Next |
 | --- | --- |
 | [Change Arrays with Common Methods](068-change-arrays-with-common-methods.md) | [Sort JavaScript Arrays Predictably](070-sort-javascript-arrays-predictably.md) |
+## References
+
+- [Array.prototype.find()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find)

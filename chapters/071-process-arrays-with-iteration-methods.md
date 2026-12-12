@@ -128,3 +128,6 @@ console.log(totalMinutes); // 60
 | Previous | Next |
 | --- | --- |
 | [Sort JavaScript Arrays Predictably](070-sort-javascript-arrays-predictably.md) | [Review JavaScript Array Methods](072-review-javascript-array-methods.md) |
+## References
+
+- [Array iteration methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#iteration_methods)

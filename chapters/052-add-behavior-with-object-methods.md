@@ -186,3 +186,6 @@ console.log(basket.count()); // 2
 | Previous | Next |
 | --- | --- |
 | [Read and Update JavaScript Object Properties](051-read-and-update-object-properties.md) | [Understand this in Object Methods](053-understand-this-in-object-methods.md) |
+## References
+
+- [Method definitions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Method_definitions)

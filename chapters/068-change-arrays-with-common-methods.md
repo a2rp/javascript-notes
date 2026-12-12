@@ -120,3 +120,6 @@ console.log(original); // ["Opening", "Finale"]
 | Previous | Next |
 | --- | --- |
 | [Create Arrays Safely](067-create-arrays-safely.md) | [Find Values in JavaScript Arrays](069-find-values-in-javascript-arrays.md) |
+## References
+
+- [Array methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#instance_methods)

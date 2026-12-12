@@ -104,3 +104,6 @@ console.log(summary); // 2025-10-09
 | Previous | Next |
 | --- | --- |
 | [Choose Clear JavaScript Date Formats](062-choose-clear-javascript-date-formats.md) | [Change JavaScript Dates with Setters](064-change-javascript-dates-with-setters.md) |
+## References
+
+- [Date getters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#instance_methods)

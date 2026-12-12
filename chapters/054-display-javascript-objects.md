@@ -162,3 +162,6 @@ console.log(savedCourse);
 | Previous | Next |
 | --- | --- |
 | [Understand this in Object Methods](053-understand-this-in-object-methods.md) | [Create Objects with Constructors](055-create-objects-with-constructors.md) |
+## References
+
+- [Object.prototype.toString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/toString)

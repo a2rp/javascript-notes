@@ -105,3 +105,6 @@ console.log(total); // 28
 | Previous | Next |
 | --- | --- |
 | [Process Arrays with Iteration Methods](071-process-arrays-with-iteration-methods.md) | [Use const with JavaScript Arrays](073-use-const-with-javascript-arrays.md) |
+## References
+
+- [Array reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)

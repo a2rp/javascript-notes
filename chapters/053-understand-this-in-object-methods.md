@@ -182,3 +182,6 @@ console.log(panel.summary()); // Build is complete.
 | Previous | Next |
 | --- | --- |
 | [Add Behavior with Object Methods](052-add-behavior-with-object-methods.md) | [Display JavaScript Objects](054-display-javascript-objects.md) |
+## References
+
+- [this operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)

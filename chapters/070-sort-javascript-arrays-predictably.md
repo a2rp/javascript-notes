@@ -108,3 +108,6 @@ console.log(scores); // [72, 95, 81]
 | Previous | Next |
 | --- | --- |
 | [Find Values in JavaScript Arrays](069-find-values-in-javascript-arrays.md) | [Process Arrays with Iteration Methods](071-process-arrays-with-iteration-methods.md) |
+## References
+
+- [Array.prototype.sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)

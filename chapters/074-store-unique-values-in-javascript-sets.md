@@ -96,3 +96,6 @@ console.log(uniqueVisits); // ["home", "docs", "contact"]
 | Previous | Next |
 | --- | --- |
 | [Use const with JavaScript Arrays](073-use-const-with-javascript-arrays.md) | [Use JavaScript Set Methods](075-use-javascript-set-methods.md) |
+## References
+
+- [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)

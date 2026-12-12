@@ -197,3 +197,6 @@ console.log(tracker.read()); // 8
 | Previous | Next |
 | --- | --- |
 | [Create Objects with Constructors](055-create-objects-with-constructors.md) | [Use Code Blocks and Block Scope](057-use-code-blocks-and-block-scope.md) |
+## References
+
+- [Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)

@@ -137,3 +137,6 @@ console.log(calculateTotal(8, 3)); // 24
 | Previous | Next |
 | --- | --- |
 | [Choose Between var, let, and const](059-choose-between-var-let-and-const.md) | [Work with JavaScript Dates](061-work-with-javascript-dates.md) |
+## References
+
+- [Strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)

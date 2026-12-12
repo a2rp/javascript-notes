@@ -126,3 +126,6 @@ console.log(seconds); // 150
 | Previous | Next |
 | --- | --- |
 | [Use JavaScript Strict Mode](060-use-javascript-strict-mode.md) | [Choose Clear JavaScript Date Formats](062-choose-clear-javascript-date-formats.md) |
+## References
+
+- [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)

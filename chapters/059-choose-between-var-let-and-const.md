@@ -154,3 +154,6 @@ console.log(total); // 12
 | Previous | Next |
 | --- | --- |
 | [Understand JavaScript Hoisting](058-understand-javascript-hoisting.md) | [Use JavaScript Strict Mode](060-use-javascript-strict-mode.md) |
+## References
+
+- [var, let, and const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#declarations)

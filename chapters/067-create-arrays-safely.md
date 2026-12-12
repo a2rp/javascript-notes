@@ -122,3 +122,6 @@ console.log(records[1].done); // false
 | Previous | Next |
 | --- | --- |
 | [Store Ordered Data in JavaScript Arrays](066-store-ordered-data-in-javascript-arrays.md) | [Change Arrays with Common Methods](068-change-arrays-with-common-methods.md) |
+## References
+
+- [Array() constructor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Array)

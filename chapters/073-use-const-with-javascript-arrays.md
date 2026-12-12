@@ -99,3 +99,6 @@ console.log(userMenu); // ["Home", "Lessons", "Practice"]
 | Previous | Next |
 | --- | --- |
 | [Review JavaScript Array Methods](072-review-javascript-array-methods.md) | [Store Unique Values in JavaScript Sets](074-store-unique-values-in-javascript-sets.md) |
+## References
+
+- [const declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)

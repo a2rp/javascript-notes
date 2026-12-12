@@ -153,3 +153,6 @@ console.log(message); // Subtotal: 36
 | Previous | Next |
 | --- | --- |
 | [Understand JavaScript Scope](056-understand-javascript-scope.md) | [Understand JavaScript Hoisting](058-understand-javascript-hoisting.md) |
+## References
+
+- [Block statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/block)

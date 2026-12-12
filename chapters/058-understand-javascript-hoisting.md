@@ -137,3 +137,6 @@ console.log(ready); // true
 | Previous | Next |
 | --- | --- |
 | [Use Code Blocks and Block Scope](057-use-code-blocks-and-block-scope.md) | [Choose Between var, let, and const](059-choose-between-var-let-and-const.md) |
+## References
+
+- [Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)

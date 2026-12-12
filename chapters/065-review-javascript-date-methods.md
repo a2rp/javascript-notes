@@ -110,3 +110,6 @@ console.log(deadline.toISOString()); // 2025-10-08T09:00:00.000Z
 | Previous | Next |
 | --- | --- |
 | [Change JavaScript Dates with Setters](064-change-javascript-dates-with-setters.md) | [Store Ordered Data in JavaScript Arrays](066-store-ordered-data-in-javascript-arrays.md) |
+## References
+
+- [Date reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)

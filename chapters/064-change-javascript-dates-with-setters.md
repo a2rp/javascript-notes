@@ -92,3 +92,6 @@ console.log(reminder.toISOString()); // 2025-06-01T09:45:00.000Z
 | Previous | Next |
 | --- | --- |
 | [Read JavaScript Date Parts](063-read-javascript-date-parts.md) | [Review JavaScript Date Methods](065-review-javascript-date-methods.md) |
+## References
+
+- [Date setters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#instance_methods)

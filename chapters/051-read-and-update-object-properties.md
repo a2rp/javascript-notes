@@ -243,3 +243,6 @@ console.log(Object.hasOwn(learnerProfile, "temporaryCode")); // false
 | Previous | Next |
 | --- | --- |
 | [Create and Read JavaScript Objects](050-create-and-read-javascript-objects.md) | [Add Behavior with Object Methods](052-add-behavior-with-object-methods.md) |
+## References
+
+- [Working with objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects)

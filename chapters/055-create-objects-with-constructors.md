@@ -155,3 +155,6 @@ console.log(task.complete); // true
 | Previous | Next |
 | --- | --- |
 | [Display JavaScript Objects](054-display-javascript-objects.md) | [Understand JavaScript Scope](056-understand-javascript-scope.md) |
+## References
+
+- [Constructor functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects#using_a_constructor_function)

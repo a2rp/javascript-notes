@@ -130,3 +130,6 @@ for (const topic of topics) {
 | Previous | Next |
 | --- | --- |
 | [Review JavaScript Date Methods](065-review-javascript-date-methods.md) | [Create Arrays Safely](067-create-arrays-safely.md) |
+## References
+
+- [Indexed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections)

@@ -109,3 +109,6 @@ console.log([...filters]); // ["recent"]
 | Previous | Next |
 | --- | --- |
 | [Store Unique Values in JavaScript Sets](074-store-unique-values-in-javascript-sets.md) | [Combine and Compare Sets](076-combine-and-compare-sets.md) |
+## References
+
+- [Set methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set#instance_methods)

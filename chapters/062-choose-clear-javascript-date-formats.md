@@ -95,3 +95,6 @@ console.log(meeting.toISOString()); // 2025-08-10T09:00:00.000Z
 | Previous | Next |
 | --- | --- |
 | [Create and Read JavaScript Dates](061-create-and-read-javascript-dates.md) | [Read JavaScript Date Parts](063-read-javascript-date-parts.md) |
+## References
+
+- [Date time string format](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#date_time_string_format)
