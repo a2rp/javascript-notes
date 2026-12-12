@@ -80,3 +80,6 @@ The result is `Sam will review the draft by Friday`.
 
 | [Previous: Set a Function Receiver with call](204-set-a-function-receiver-with-call.md) | [Next: Create a Bound Function with bind](206-create-a-bound-function-with-bind.md) |
 | --- | ---: |
+## References
+
+- [Function.prototype.apply()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)

@@ -88,3 +88,6 @@ The results are `8` and `20`.
 
 | [Previous: Understand this Inside Functions](203-understand-this-inside-functions.md) | [Next: Set a Function Receiver with apply](205-set-a-function-receiver-with-apply.md) |
 | --- | ---: |
+## References
+
+- [Function.prototype.call()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)

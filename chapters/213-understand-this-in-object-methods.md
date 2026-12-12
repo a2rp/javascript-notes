@@ -101,3 +101,6 @@ The result is `42`.
 
 | [Previous: Define Objects to Describe Data](212-define-objects-to-describe-data.md) | [Next: Iterate Over Object Properties](214-iterate-over-object-properties.md) |
 | --- | ---: |
+## References
+
+- [this operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)

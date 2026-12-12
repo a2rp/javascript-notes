@@ -94,3 +94,6 @@ The results are `image` and `audio`.
 
 | [Previous: Protect Objects from Changes](217-protect-objects-from-changes.md) | [Next: Review the JavaScript Object Reference](219-review-javascript-object-reference.md) |
 | --- | ---: |
+## References
+
+- [Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain)

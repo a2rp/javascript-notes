@@ -91,3 +91,6 @@ The summary is `Objects takes 12 minutes`; the object can no longer gain new pro
 
 | [Previous: Check Your Advanced Function Skills](210-check-your-advanced-function-skills.md) | [Next: Define Objects to Describe Data](212-define-objects-to-describe-data.md) |
 | --- | ---: |
+## References
+
+- [Working with objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects)

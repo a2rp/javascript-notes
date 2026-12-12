@@ -107,3 +107,6 @@ The result is `Read notes: done`.
 
 | [Previous: Review the JavaScript Object Reference](219-review-javascript-object-reference.md) | [Next: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) |
 | --- | ---: |
+## References
+
+- [Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)

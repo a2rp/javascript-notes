@@ -91,3 +91,6 @@ After the delay, it prints `Loaded`.
 
 | [Previous: Use Static Class Methods](222-use-static-class-methods.md) | [Next: Run Work Without Blocking the Page](224-run-work-without-blocking-the-page.md) |
 | --- | ---: |
+## References
+
+- [Asynchronous JavaScript](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS)

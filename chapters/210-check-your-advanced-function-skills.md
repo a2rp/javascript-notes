@@ -82,3 +82,6 @@ The result is `["Attempts: 1", "Attempts: 2", "Attempts: 3"]`.
 
 | [Previous: Use Function References Effectively](209-use-function-references-effectively.md) | [Next: Explore the JavaScript Object Learning Path](211-explore-the-javascript-object-learning-path.md) |
 | --- | ---: |
+## References
+
+- [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)

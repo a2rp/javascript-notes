@@ -118,3 +118,6 @@ The result is `Homepage copy is under review`.
 
 | [Previous: Explore the JavaScript Object Learning Path](211-explore-the-javascript-object-learning-path.md) | [Next: Understand this in Object Methods](213-understand-this-in-object-methods.md) |
 | --- | ---: |
+## References
+
+- [Object initializer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)

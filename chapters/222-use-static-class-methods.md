@@ -108,3 +108,6 @@ The outputs are `0` and `7`.
 
 | [Previous: Extend a Class with Inheritance](221-extend-a-class-with-inheritance.md) | [Learn the Asynchronous JavaScript Path](223-learn-the-asynchronous-javascript-path.md) |
 | --- | ---: |
+## References
+
+- [static](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)

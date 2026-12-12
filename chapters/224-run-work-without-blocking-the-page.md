@@ -72,3 +72,6 @@ It prints `42` after the timer completes.
 
 | [Previous: Learn the Asynchronous JavaScript Path](223-learn-the-asynchronous-javascript-path.md) | [Next: Schedule Future Work with Callbacks](225-schedule-future-work-with-callbacks.md) |
 | --- | ---: |
+## References
+
+- [Concurrency model and event loop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model)

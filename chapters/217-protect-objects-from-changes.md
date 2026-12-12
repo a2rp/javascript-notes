@@ -78,3 +78,6 @@ The result is `true`.
 
 | [Previous: Copy and Update Objects Safely](216-copy-and-update-objects-safely.md) | [Next: Share Behavior Through Prototypes](218-share-behavior-through-prototypes.md) |
 | --- | ---: |
+## References
+
+- [Object.freeze()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze)

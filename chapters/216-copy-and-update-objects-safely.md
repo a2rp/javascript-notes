@@ -91,3 +91,6 @@ The result is `{ theme: "dark", density: "comfortable" }`.
 
 | [Previous: Add Controlled Access with Getters and Setters](215-add-controlled-access-with-getters-and-setters.md) | [Next: Protect Objects from Changes](217-protect-objects-from-changes.md) |
 | --- | ---: |
+## References
+
+- [Object.assign()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)

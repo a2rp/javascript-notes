@@ -119,3 +119,6 @@ The result is `20`.
 
 | [Previous: Choose the Right Function Form](200-choose-the-right-function-form.md) | [Next: Pass Callbacks to Control Work](202-pass-callbacks-to-control-work.md) |
 | --- | ---: |
+## References
+
+- [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)

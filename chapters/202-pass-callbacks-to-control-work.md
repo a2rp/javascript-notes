@@ -113,3 +113,6 @@ The valid callback receives `3` and prints `Accepted 3`.
 
 | [Previous: Define Functions for Clear Reuse](201-define-functions-for-clear-reuse.md) | [Next: Understand this Inside Functions](203-understand-this-inside-functions.md) |
 | --- | ---: |
+## References
+
+- [Callback function](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)

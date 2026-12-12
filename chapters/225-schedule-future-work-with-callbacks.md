@@ -103,3 +103,6 @@ The promise fulfills with `15`.
 
 | [Previous: Run Work Without Blocking the Page](224-run-work-without-blocking-the-page.md) | [Next: Represent Completion with Promises](226-represent-completion-with-promises.md) |
 | --- | ---: |
+## References
+
+- [setTimeout()](https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout)

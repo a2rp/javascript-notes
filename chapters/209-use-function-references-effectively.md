@@ -89,3 +89,6 @@ The result is `18`.
 
 | [Previous: Keep Private State with Closures](208-keep-private-state-with-closures.md) | [Next: Check Your Advanced Function Skills](210-check-your-advanced-function-skills.md) |
 | --- | ---: |
+## References
+
+- [Function object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function)
