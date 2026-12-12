@@ -93,3 +93,6 @@ Numeric collation sorts chapters in number order, and the count uses the request
 
 | [Previous: Practice with JavaScript Examples](276-practice-with-javascript-examples.md) | [Next: Manage Resources with JavaScript](278-manage-resources-with-javascript.md) |
 | --- | ---: |
+## References
+
+- [Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl)

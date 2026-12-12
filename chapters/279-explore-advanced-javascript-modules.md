@@ -93,3 +93,6 @@ The consumer imports the selected public functions from one clear module path.
 
 | [Previous: Manage Resources with JavaScript](278-manage-resources-with-javascript.md) | [Next: Run JavaScript with Node.js](280-run-javascript-with-nodejs.md) |
 | --- | ---: |
+## References
+
+- [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)

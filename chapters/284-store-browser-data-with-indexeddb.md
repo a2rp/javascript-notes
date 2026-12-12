@@ -158,3 +158,6 @@ The transaction's `complete` event confirms that the write group committed. Its 
 
 | [Previous: Use Testing and Code Quality Tools](283-use-testing-and-code-quality-tools.md) | [Next: Communicate with WebSockets and Server-Sent Events](285-communicate-with-websockets-and-server-sent-events.md) |
 | --- | ---: |
+## References
+
+- [IndexedDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)

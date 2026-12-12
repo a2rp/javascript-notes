@@ -166,3 +166,6 @@ The prefix check prevents this worker from deleting caches that belong to anothe
 
 | [Previous: Observe Changes in the DOM](286-observe-changes-in-the-dom.md) | [Next: Manage JavaScript Memory](288-manage-javascript-memory.md) |
 | --- | ---: |
+## References
+
+- [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API)

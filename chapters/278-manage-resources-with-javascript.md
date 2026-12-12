@@ -112,3 +112,6 @@ The lock is released after a successful read or when `read()` throws.
 
 | [Previous: Format Values for Locales with Intl](277-format-values-for-locales-with-intl.md) | [Next: Explore Advanced JavaScript Modules](279-explore-advanced-javascript-modules.md) |
 | --- | ---: |
+## References
+
+- [FinalizationRegistry](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/FinalizationRegistry)

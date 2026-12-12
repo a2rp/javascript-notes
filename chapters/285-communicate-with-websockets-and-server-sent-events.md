@@ -184,3 +184,6 @@ The returned function closes the persistent connection so the caller can clean u
 
 | [Previous: Store Browser Data with IndexedDB](284-store-browser-data-with-indexeddb.md) | [Next: Observe Changes in the DOM](286-observe-changes-in-the-dom.md) |
 | --- | ---: |
+## References
+
+- [WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)

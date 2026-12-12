@@ -103,3 +103,6 @@ The function creates elements safely and handles success, empty data, and reques
 
 | [Previous: Understand JSONP](275-understand-jsonp.md) | [Next: Format Values for Locales with Intl](277-format-values-for-locales-with-intl.md) |
 | --- | ---: |
+## References
+
+- [JavaScript guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)

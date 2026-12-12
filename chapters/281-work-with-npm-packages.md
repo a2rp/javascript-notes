@@ -88,3 +88,6 @@ Run `npm run runtime` to display the Node version used by the project.
 
 | [Previous: Run JavaScript with Node.js](280-run-javascript-with-nodejs.md) | [Next: Test JavaScript Functions](282-test-javascript-functions.md) |
 | --- | ---: |
+## References
+
+- [npm documentation](https://docs.npmjs.com/)

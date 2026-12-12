@@ -95,3 +95,6 @@ The program handles the expected missing-file case and lets unexpected errors re
 
 | [Previous: Explore Advanced JavaScript Modules](279-explore-advanced-javascript-modules.md) | [Next: Work with npm Packages](281-work-with-npm-packages.md) |
 | --- | ---: |
+## References
+
+- [Node.js getting started](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)

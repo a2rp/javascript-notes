@@ -120,3 +120,6 @@ The tests cover a valid result and a rejected invalid result.
 
 | [Previous: Work with npm Packages](281-work-with-npm-packages.md) | [Next: Use Testing and Code Quality Tools](283-use-testing-and-code-quality-tools.md) |
 | --- | ---: |
+## References
+
+- [Node.js test runner](https://nodejs.org/api/test.html)

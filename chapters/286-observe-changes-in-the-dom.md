@@ -159,3 +159,6 @@ The positive root margin lets the callback run shortly before an image reaches t
 
 | [Previous: Communicate with WebSockets and Server-Sent Events](285-communicate-with-websockets-and-server-sent-events.md) | [Next: Build a Service Worker](287-build-a-service-worker.md) |
 | --- | ---: |
+## References
+
+- [MutationObserver](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver)

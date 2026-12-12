@@ -178,3 +178,6 @@ The same callback reference is used for registration and removal, so the listene
 
 | [Previous: Build a Service Worker](287-build-a-service-worker.md) | [All chapter files](./) |
 | --- | ---: |
+## References
+
+- [Memory management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_management)
