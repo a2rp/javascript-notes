@@ -93,3 +93,6 @@ console.log(process(item)); // Skipped duplicate
 | Previous | Next |
 | --- | --- |
 | [Combine and Compare Sets](076-combine-and-compare-sets.md) | [Review JavaScript Set Tools](078-review-javascript-set-tools.md) |
+## References
+
+- [WeakSet](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakSet)

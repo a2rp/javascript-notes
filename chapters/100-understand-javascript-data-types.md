@@ -84,3 +84,6 @@ The `labels` field reports `object` because arrays are objects in JavaScript.
 | Previous | Next |
 | --- | --- |
 | [Use Regular Expression Search Methods](099-use-regular-expression-search-methods.md) | [Recognize JavaScript Primitive Values](101-recognize-javascript-primitive-values.md) |
+## References
+
+- [JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures)

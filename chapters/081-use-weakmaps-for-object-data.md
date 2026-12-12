@@ -102,3 +102,6 @@ console.log(statusByJob.get(job)); // complete
 | Previous | Next |
 | --- | --- |
 | [Use JavaScript Map Methods](080-use-javascript-map-methods.md) | [Review JavaScript Map Tools](082-review-javascript-map-tools.md) |
+## References
+
+- [WeakMap](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap)

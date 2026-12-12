@@ -118,3 +118,6 @@ console.log(timer.next().done); // true
 | Previous | Next |
 | --- | --- |
 | [Loop Through JavaScript Iterables](084-loop-through-javascript-iterables.md) | [Generate Values on Demand](086-generate-values-on-demand.md) |
+## References
+
+- [Iterator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator)

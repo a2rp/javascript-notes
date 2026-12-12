@@ -85,3 +85,6 @@ console.log(hasMapWord.test("mapping data")); // false
 | Previous | Next |
 | --- | --- |
 | [Match Character Classes](092-match-character-classes.md) | [Check Positions with Regular Expression Assertions](094-check-positions-with-regular-expression-assertions.md) |
+## References
+
+- [Regular expression assertions and boundaries](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions)

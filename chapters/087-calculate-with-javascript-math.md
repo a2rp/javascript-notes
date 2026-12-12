@@ -95,3 +95,6 @@ console.log(clamped); // 100
 | Previous | Next |
 | --- | --- |
 | [Generate Values on Demand](086-generate-values-on-demand.md) | [Choose JavaScript Math Methods](088-choose-javascript-math-methods.md) |
+## References
+
+- [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)

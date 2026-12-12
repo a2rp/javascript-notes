@@ -97,3 +97,6 @@ console.log(version.groups.patch); // 3
 | Previous | Next |
 | --- | --- |
 | [Check Positions with Regular Expression Assertions](094-check-positions-with-regular-expression-assertions.md) | [Control Repetition with Quantifiers](096-control-repetition-with-quantifiers.md) |
+## References
+
+- [Groups and backreferences](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences)

@@ -89,3 +89,6 @@ console.log(cardCode.test("LIB-12345")); // false
 | Previous | Next |
 | --- | --- |
 | [Control Repetition with Quantifiers](096-control-repetition-with-quantifiers.md) | [Create Regular Expression Objects](098-create-regular-expression-objects.md) |
+## References
+
+- [Regular expression examples](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet)

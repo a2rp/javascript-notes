@@ -135,3 +135,6 @@ console.log([...pageNumbers(3)]); // [1, 2, 3]
 | Previous | Next |
 | --- | --- |
 | [Read Values from JavaScript Iterators](085-read-values-from-javascript-iterators.md) | [Use JavaScript Math Tools](087-calculate-with-javascript-math.md) |
+## References
+
+- [Generators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators)

@@ -110,3 +110,6 @@ for (const [name, quantity] of supplies) {
 | Previous | Next |
 | --- | --- |
 | [Control Repeated Work with JavaScript Loops](083-control-repeated-work-with-javascript-loops.md) | [Read Values from JavaScript Iterators](085-read-values-from-javascript-iterators.md) |
+## References
+
+- [Iteration protocols](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols)

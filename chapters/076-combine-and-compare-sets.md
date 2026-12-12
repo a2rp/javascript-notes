@@ -94,3 +94,6 @@ console.log(designOnly); // ["Ari"]
 | Previous | Next |
 | --- | --- |
 | [Use JavaScript Set Methods](075-use-javascript-set-methods.md) | [Use WeakSets for Object Membership](077-use-weaksets-for-object-membership.md) |
+## References
+
+- [Set operations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set#implementing_basic_set_operations)

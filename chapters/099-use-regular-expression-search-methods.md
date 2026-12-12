@@ -93,3 +93,6 @@ console.log(result); // [["apples", 4], ["pears", 7]]
 | Previous | Next |
 | --- | --- |
 | [Create Regular Expression Objects](098-create-regular-expression-objects.md) | [Understand JavaScript Data Types](100-understand-javascript-data-types.md) |
+## References
+
+- [String methods that work with regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions#using_regular_expressions_in_javascript)

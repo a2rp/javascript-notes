@@ -96,3 +96,6 @@ console.log(coin);
 | Previous | Next |
 | --- | --- |
 | [Choose JavaScript Math Methods](088-choose-javascript-math-methods.md) | [Describe Patterns with Regular Expressions](090-describe-patterns-with-regular-expressions.md) |
+## References
+
+- [Math.random()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random)

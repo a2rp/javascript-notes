@@ -87,3 +87,6 @@ console.log(input.match(/\[[^\]]+\]/g)); // ["[alpha]", "[beta]"]
 | Previous | Next |
 | --- | --- |
 | [Group Parts of a Regular Expression](095-group-parts-of-a-regular-expression.md) | [Build Practical Regular Expression Patterns](097-build-practical-regular-expression-patterns.md) |
+## References
+
+- [Quantifiers](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers)

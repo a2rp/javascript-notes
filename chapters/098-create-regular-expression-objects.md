@@ -107,3 +107,6 @@ console.log(exact.test("javascript")); // true
 | Previous | Next |
 | --- | --- |
 | [Build Practical Regular Expression Patterns](097-build-practical-regular-expression-patterns.md) | [Use Regular Expression Search Methods](099-use-regular-expression-search-methods.md) |
+## References
+
+- [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)

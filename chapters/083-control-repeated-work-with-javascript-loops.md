@@ -147,3 +147,6 @@ console.log(answer); // 12
 | Previous | Next |
 | --- | --- |
 | [Review JavaScript Map Tools](082-review-javascript-map-tools.md) | [Loop Through JavaScript Iterables](084-loop-through-javascript-iterables.md) |
+## References
+
+- [Loops and iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)

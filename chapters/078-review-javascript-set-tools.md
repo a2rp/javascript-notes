@@ -81,3 +81,6 @@ console.log(queue); // ["dates", "arrays", "sets"]
 | Previous | Next |
 | --- | --- |
 | [Use WeakSets for Object Membership](077-use-weaksets-for-object-membership.md) | [Store Keyed Data in JavaScript Maps](079-store-keyed-data-in-javascript-maps.md) |
+## References
+
+- [Set reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)

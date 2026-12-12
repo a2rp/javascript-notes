@@ -87,3 +87,6 @@ console.log(identifier.test("alpha2")); // false
 | Previous | Next |
 | --- | --- |
 | [Use Regular Expression Metacharacters](093-use-regular-expression-metacharacters.md) | [Group Parts of a Regular Expression](095-group-parts-of-a-regular-expression.md) |
+## References
+
+- [Assertions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions)

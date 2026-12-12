@@ -82,3 +82,6 @@ console.log(visits.size); // 3
 | Previous | Next |
 | --- | --- |
 | [Use WeakMaps for Object Data](081-use-weakmaps-for-object-data.md) | [Control Repeated Work with JavaScript Loops](083-control-repeated-work-with-javascript-loops.md) |
+## References
+
+- [Map reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)

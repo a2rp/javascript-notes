@@ -95,3 +95,6 @@ console.log(note.match(/[A-Z]+/g)); // ["TODO", "FIXME"]
 | Previous | Next |
 | --- | --- |
 | [Describe Patterns with Regular Expressions](090-describe-patterns-with-regular-expressions.md) | [Match Character Classes](092-match-character-classes.md) |
+## References
+
+- [Regular expression flags](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions#advanced_searching_with_flags)

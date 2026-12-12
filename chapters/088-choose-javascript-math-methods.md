@@ -93,3 +93,6 @@ console.log(progress); // 1
 | Previous | Next |
 | --- | --- |
 | [Calculate with JavaScript Math](087-calculate-with-javascript-math.md) | [Create Random Values with JavaScript](089-create-random-values-with-javascript.md) |
+## References
+
+- [Math methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math#static_methods)

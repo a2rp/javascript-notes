@@ -91,3 +91,6 @@ console.log(match[0]); // 583
 | Previous | Next |
 | --- | --- |
 | [Create Random Values with JavaScript](089-create-random-values-with-javascript.md) | [Choose Regular Expression Flags](091-choose-regular-expression-flags.md) |
+## References
+
+- [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)

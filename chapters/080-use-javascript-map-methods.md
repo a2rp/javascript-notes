@@ -113,3 +113,6 @@ for (const [item, count] of stock) {
 | Previous | Next |
 | --- | --- |
 | [Store Keyed Data in JavaScript Maps](079-store-keyed-data-in-javascript-maps.md) | [Use WeakMaps for Private Object Data](081-use-weakmaps-for-object-data.md) |
+## References
+
+- [Map methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map#instance_methods)

@@ -92,3 +92,6 @@ console.log(codePattern.test("r42")); // false
 | Previous | Next |
 | --- | --- |
 | [Choose Regular Expression Flags](091-choose-regular-expression-flags.md) | [Use Regular Expression Metacharacters](093-use-regular-expression-metacharacters.md) |
+## References
+
+- [Character classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes)
