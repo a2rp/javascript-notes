@@ -57,3 +57,6 @@ console.log(eventJson);
 | Previous | Next |
 | --- | --- |
 | [Write Valid JSON Syntax](166-write-valid-json-syntax.md) | [Parse JSON into JavaScript Values](168-parse-json-into-javascript-values.md) |
+## References
+
+- [JSON data types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON#javascript_and_json_differences)

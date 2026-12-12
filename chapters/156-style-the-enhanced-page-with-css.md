@@ -93,3 +93,6 @@ highlightToggle.addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Add JavaScript-Powered Features](155-add-javascript-powered-features.md) | [Understand the Browser Window](157-understand-the-browser-window.md) |
+## References
+
+- [CSS styling basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)

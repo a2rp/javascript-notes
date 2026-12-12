@@ -53,3 +53,6 @@ capabilityReport.textContent = `Language: ${language}. Location API: ${locationS
 | Previous | Next |
 | --- | --- |
 | [Work with Browser Session History](160-work-with-browser-session-history.md) | [Use Browser Dialogs Carefully](162-use-browser-dialogs-carefully.md) |
+## References
+
+- [Navigator](https://developer.mozilla.org/en-US/docs/Web/API/Navigator)

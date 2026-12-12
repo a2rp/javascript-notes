@@ -71,3 +71,6 @@ drawingPad.addEventListener("pointercancel", () => {
 | Previous | Next |
 | --- | --- |
 | [Request a Location with Geolocation](174-request-a-location-with-geolocation.md) | [Store Browser Data with Web Storage](176-store-browser-data-with-web-storage.md) |
+## References
+
+- [Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events)

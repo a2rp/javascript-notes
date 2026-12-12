@@ -74,3 +74,6 @@ messageField.addEventListener("input", () => {
 | Previous | Next |
 | --- | --- |
 | [Manage Event Handlers](150-manage-event-handlers.md) | [Handle Events with addEventListener](152-handle-events-with-add-event-listener.md) |
+## References
+
+- [EventTarget.addEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)

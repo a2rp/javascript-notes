@@ -69,3 +69,6 @@ leaveButton.addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Read Browser Capabilities](161-read-browser-capabilities.md) | [Work with Browser Cookies](163-work-with-browser-cookies.md) |
+## References
+
+- [Window alert()](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)

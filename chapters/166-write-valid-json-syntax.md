@@ -69,3 +69,6 @@ Correct this invalid JSON: `{name: 'Ari', "scores": [8, 9,],}`.
 | Previous | Next |
 | --- | --- |
 | [Understand JSON Data](165-understand-json-data.md) | [Choose Valid JSON Value Types](167-choose-valid-json-value-types.md) |
+## References
+
+- [JSON syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON)

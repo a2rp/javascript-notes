@@ -52,3 +52,6 @@ apiStatus.textContent = "geolocation" in navigator
 | Previous | Next |
 | --- | --- |
 | [Compare JSON and XML](172-compare-json-and-xml.md) | [Request a Location with Geolocation](174-request-a-location-with-geolocation.md) |
+## References
+
+- [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API)

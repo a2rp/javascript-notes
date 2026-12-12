@@ -75,3 +75,6 @@ window.addEventListener("resize", showViewportSize);
 | Previous | Next |
 | --- | --- |
 | [Style the Enhanced Page with CSS](156-style-the-enhanced-page-with-css.md) | [Read Screen Information](158-read-screen-information.md) |
+## References
+
+- [Window](https://developer.mozilla.org/en-US/docs/Web/API/Window)

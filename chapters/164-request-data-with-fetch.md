@@ -84,3 +84,6 @@ showMessage();
 | Previous | Next |
 | --- | --- |
 | [Work with Browser Cookies](163-work-with-browser-cookies.md) | [Understand JSON Data](165-understand-json-data.md) |
+## References
+
+- [Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)

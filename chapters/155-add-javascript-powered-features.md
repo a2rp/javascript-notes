@@ -72,3 +72,6 @@ draft.addEventListener("input", () => {
 | Previous | Next |
 | --- | --- |
 | [Enhance Progressively with JavaScript](154-enhance-progressively-with-javascript.md) | [Style the Enhanced Page with CSS](156-style-the-enhanced-page-with-css.md) |
+## References
+
+- [JavaScript first steps](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting)

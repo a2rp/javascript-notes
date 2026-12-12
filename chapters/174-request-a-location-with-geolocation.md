@@ -75,3 +75,6 @@ document.querySelector("#locate").addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Understand Web APIs](173-understand-web-apis.md) | [Handle Mouse, Pen, and Touch with Pointer Events](175-handle-mouse-pen-and-touch-with-pointer-events.md) |
+## References
+
+- [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)

@@ -63,3 +63,6 @@ output.textContent = title ?? "Book title is unavailable.";
 | Previous | Next |
 | --- | --- |
 | [Display JSON Data in a Page](171-display-json-data-in-a-page.md) | [Understand Web APIs](173-understand-web-apis.md) |
+## References
+
+- [XML introduction](https://developer.mozilla.org/en-US/docs/Web/XML)

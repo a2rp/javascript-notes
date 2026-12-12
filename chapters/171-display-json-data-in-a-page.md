@@ -62,3 +62,6 @@ for (const book of books) {
 | Previous | Next |
 | --- | --- |
 | [Load and Send JSON Data](170-load-and-send-json-data.md) | [Compare JSON and XML](172-compare-json-and-xml.md) |
+## References
+
+- [Node.textContent](https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent)

@@ -70,3 +70,6 @@ if (topic) topicName.textContent = `Selected topic: ${topic}`;
 | Previous | Next |
 | --- | --- |
 | [Read Screen Information](158-read-screen-information.md) | [Work with Browser Session History](160-work-with-browser-session-history.md) |
+## References
+
+- [URL](https://developer.mozilla.org/en-US/docs/Web/API/URL)

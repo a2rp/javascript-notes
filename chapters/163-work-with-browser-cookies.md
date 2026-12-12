@@ -62,3 +62,6 @@ console.log(getDisplayMode());
 | Previous | Next |
 | --- | --- |
 | [Use Browser Dialogs Carefully](162-use-browser-dialogs-carefully.md) | [Request Data with Fetch](164-request-data-with-fetch.md) |
+## References
+
+- [Document.cookie](https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie)

@@ -80,3 +80,6 @@ feedback.addEventListener("submit", (event) => {
 | Previous | Next |
 | --- | --- |
 | [Build with HTML First](153-build-with-html-first.md) | [Add JavaScript-Powered Features](155-add-javascript-powered-features.md) |
+## References
+
+- [Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)

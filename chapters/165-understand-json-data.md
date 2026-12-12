@@ -60,3 +60,6 @@ welcome.textContent = `Welcome, ${customer.name} from ${customer.city}.`;
 | Previous | Next |
 | --- | --- |
 | [Request Data with Fetch](164-request-data-with-fetch.md) | [Write Valid JSON Syntax](166-write-valid-json-syntax.md) |
+## References
+
+- [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)

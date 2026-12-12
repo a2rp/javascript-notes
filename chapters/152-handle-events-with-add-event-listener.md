@@ -77,3 +77,6 @@ tasks.addEventListener("click", (event) => {
 | Previous | Next |
 | --- | --- |
 | [Connect DOM Events to Elements](151-connect-dom-events-to-elements.md) | [Build with HTML First](153-build-with-html-first.md) |
+## References
+
+- [EventTarget.addEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)

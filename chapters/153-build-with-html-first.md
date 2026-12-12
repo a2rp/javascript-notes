@@ -72,3 +72,6 @@ Create a small FAQ that is usable before any JavaScript is added.
 | Previous | Next |
 | --- | --- |
 | [Handle Events with addEventListener](152-handle-events-with-add-event-listener.md) | [Enhance Progressively with JavaScript](154-enhance-progressively-with-javascript.md) |
+## References
+
+- [HTML basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

@@ -71,3 +71,6 @@ showServerMessage();
 | Previous | Next |
 | --- | --- |
 | [Convert JavaScript Values to JSON Text](169-convert-javascript-values-to-json-text.md) | [Display JSON Data in a Page](171-display-json-data-in-a-page.md) |
+## References
+
+- [Using Fetch: making requests](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#making_a_request)

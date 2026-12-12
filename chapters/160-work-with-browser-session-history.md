@@ -77,3 +77,6 @@ renderSection(initialSection);
 | Previous | Next |
 | --- | --- |
 | [Read and Change the Page URL](159-read-and-change-the-page-url.md) | [Read Browser Capabilities](161-read-browser-capabilities.md) |
+## References
+
+- [History API](https://developer.mozilla.org/en-US/docs/Web/API/History_API)

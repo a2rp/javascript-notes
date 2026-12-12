@@ -66,3 +66,6 @@ console.log(restored.chapter);
 | Previous | Next |
 | --- | --- |
 | [Parse JSON into JavaScript Values](168-parse-json-into-javascript-values.md) | [Load and Send JSON Data](170-load-and-send-json-data.md) |
+## References
+
+- [JSON.stringify()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)

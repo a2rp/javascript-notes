@@ -76,3 +76,6 @@ console.log(total); // 25
 | Previous | Next |
 | --- | --- |
 | [Choose Valid JSON Value Types](167-choose-valid-json-value-types.md) | [Convert JavaScript Values to JSON Text](169-convert-javascript-values-to-json-text.md) |
+## References
+
+- [JSON.parse()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
