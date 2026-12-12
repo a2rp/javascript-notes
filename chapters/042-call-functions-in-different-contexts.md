@@ -240,3 +240,6 @@ Use an immediately invoked function to create a temporary value and print it.
 
 | [Previous: Write Your First JavaScript Function](041-write-your-first-javascript-function.md) | [Next: Pass Data to JavaScript Functions](043-pass-data-to-javascript-functions.md) |
 | --- | ---: |
+## References
+
+- [Function.prototype.call()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)

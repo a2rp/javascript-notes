@@ -289,3 +289,6 @@ console.log("Average tasks per day:", report);
 
 | [Previous: Work with JavaScript Numbers](034-work-with-javascript-numbers.md) | [Next: Understand JavaScript Number Properties](036-understand-javascript-number-properties.md) |
 | --- | ---: |
+## References
+
+- [Number methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)

@@ -252,3 +252,6 @@ console.log(invitation);
 
 | [Previous: Understand How JavaScript Controls Program Flow](028-understand-how-javascript-controls-program-flow.md) | [Next: Format Text with JavaScript Template Literals](030-format-text-with-javascript-template-literals.md) |
 | --- | ---: |
+## References
+
+- [Text formatting: strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Text_formatting)

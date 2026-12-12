@@ -347,3 +347,6 @@ If the identifier can be shorter than four characters, first decide how that cas
 
 | [Previous: Format Text with JavaScript Template Literals](030-format-text-with-javascript-template-literals.md) | [Next: Search JavaScript Strings](032-find-text-inside-javascript-strings.md) |
 | --- | ---: |
+## References
+
+- [String methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)

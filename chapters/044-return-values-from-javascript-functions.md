@@ -277,3 +277,6 @@ console.log(average([]));
 
 | [Previous: Pass Data to JavaScript Functions](043-pass-data-to-javascript-functions.md) | [Next: Understand JavaScript Function Arguments](045-understand-javascript-function-arguments.md) |
 | --- | ---: |
+## References
+
+- [return statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return)

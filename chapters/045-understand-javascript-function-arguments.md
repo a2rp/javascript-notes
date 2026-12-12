@@ -297,3 +297,6 @@ console.log(updatedProfile.city);
 
 | [Previous: Return Values from JavaScript Functions](044-return-values-from-javascript-functions.md) | [Next: Store Functions in Expressions](046-store-functions-in-expressions.md) |
 | --- | ---: |
+## References
+
+- [The arguments object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/arguments)

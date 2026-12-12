@@ -274,3 +274,6 @@ if (Number.isFinite(measurement)) {
 
 | [Previous: Use the JavaScript String Reference](033-use-the-javascript-string-reference.md) | [Next: Convert and Format Values with JavaScript Number Methods](035-convert-and-format-values-with-javascript-number-methods.md) |
 | --- | ---: |
+## References
+
+- [Numbers and strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_strings)

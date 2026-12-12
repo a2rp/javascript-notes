@@ -317,3 +317,6 @@ console.log(targetRow, targetColumn); // 1 1
 
 | [Previous: Repeat While a Condition Is True](025-repeat-while-a-condition-is-true.md) | [Next: Skip an Iteration with continue](027-skip-an-iteration-with-continue.md) |
 | --- | ---: |
+## References
+
+- [break statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/break)

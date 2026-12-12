@@ -308,3 +308,6 @@ if (position === -1) {
 
 | [Previous: Use Built-In Methods on JavaScript Strings](031-use-built-in-methods-on-javascript-strings.md) | [Next: Use the JavaScript String Reference](033-use-the-javascript-string-reference.md) |
 | --- | ---: |
+## References
+
+- [String.prototype.includes()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes)

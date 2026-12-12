@@ -252,3 +252,6 @@ console.log(balanceDisplay);
 
 | [Previous: Understand JavaScript Number Properties](036-understand-javascript-number-properties.md) | [Next: Work with JavaScript Bitwise Operators](038-work-with-javascript-bitwise-operators.md) |
 | --- | ---: |
+## References
+
+- [Number reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)

@@ -239,3 +239,6 @@ console.log(sameCoordinates);
 
 | [Previous: Model Data with JavaScript Objects](049-model-data-with-javascript-objects.md) | [Next: Read and Update Object Properties](051-read-and-update-object-properties.md) |
 | --- | ---: |
+## References
+
+- [Object initializer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)

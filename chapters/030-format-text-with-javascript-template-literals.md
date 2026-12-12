@@ -264,3 +264,6 @@ console.log(deliveryMessage);
 
 | [Previous: Store and Combine Text with JavaScript Strings](029-store-and-combine-text-with-javascript-strings.md) | [Next: Use Built-In Methods on JavaScript Strings](031-use-built-in-methods-on-javascript-strings.md) |
 | --- | ---: |
+## References
+
+- [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)

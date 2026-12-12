@@ -220,3 +220,6 @@ Choosing the tolerance is part of the problem. Number.EPSILON alone is not the r
 
 | [Previous: Convert and Format Values with JavaScript Number Methods](035-convert-and-format-values-with-javascript-number-methods.md) | [Next: Use the JavaScript Number Reference](037-use-the-javascript-number-reference.md) |
 | --- | ---: |
+## References
+
+- [Number properties](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number#static_properties)

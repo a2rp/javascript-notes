@@ -249,3 +249,6 @@ console.log(message);
 
 | [Previous: Understand JavaScript Function Arguments](045-understand-javascript-function-arguments.md) | [Next: Write JavaScript Arrow Functions](047-write-javascript-arrow-functions.md) |
 | --- | ---: |
+## References
+
+- [Function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function)

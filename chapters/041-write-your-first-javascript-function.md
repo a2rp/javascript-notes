@@ -204,3 +204,6 @@ prepareWorkspace();
 
 | [Previous: Build Reusable JavaScript Functions](040-build-reusable-javascript-functions.md) | [Next: Call Functions in Different Contexts](042-call-functions-in-different-contexts.md) |
 | --- | ---: |
+## References
+
+- [Function declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)

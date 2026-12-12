@@ -279,3 +279,6 @@ console.log(isValidRating(7));
 
 | [Previous: Call Functions in Different Contexts](042-call-functions-in-different-contexts.md) | [Next: Return Values from JavaScript Functions](044-return-values-from-javascript-functions.md) |
 | --- | ---: |
+## References
+
+- [Function parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#function_parameters)

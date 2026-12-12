@@ -315,3 +315,6 @@ setTimeout(runCheck, 700);
 
 | [Previous: Write JavaScript Arrow Functions](047-write-javascript-arrow-functions.md) | [Next: Model Data with JavaScript Objects](049-model-data-with-javascript-objects.md) |
 | --- | ---: |
+## References
+
+- [Window.setTimeout()](https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout)

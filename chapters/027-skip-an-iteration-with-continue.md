@@ -248,3 +248,6 @@ for (let number = 1; number <= 12; number++) {
 
 | [Previous: Stop a Loop or Switch with break](026-stop-a-loop-or-switch-with-break.md) | [Next: Understand How JavaScript Controls Program Flow](028-understand-how-javascript-controls-program-flow.md) |
 | --- | ---: |
+## References
+
+- [continue statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/continue)

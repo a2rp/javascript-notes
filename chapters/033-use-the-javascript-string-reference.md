@@ -310,3 +310,6 @@ console.log(visibleCount);
 
 | [Previous: Find Text Inside JavaScript Strings](032-find-text-inside-javascript-strings.md) | [Next: Work with JavaScript Numbers](034-work-with-javascript-numbers.md) |
 | --- | ---: |
+## References
+
+- [String reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)

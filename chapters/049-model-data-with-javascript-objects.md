@@ -232,3 +232,6 @@ console.log(learner.completedLessons);
 
 | [Previous: Schedule Work with JavaScript Timers](048-schedule-work-with-javascript-timers.md) | [Next: Create and Read JavaScript Objects](050-create-and-read-javascript-objects.md) |
 | --- | ---: |
+## References
+
+- [Working with objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects)

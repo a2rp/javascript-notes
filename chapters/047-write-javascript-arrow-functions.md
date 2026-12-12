@@ -229,3 +229,6 @@ console.log(showInfo("Build complete"));
 
 | [Previous: Store Functions in Expressions](046-store-functions-in-expressions.md) | [Next: Schedule Work with JavaScript Timers](048-schedule-work-with-javascript-timers.md) |
 | --- | ---: |
+## References
+
+- [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)

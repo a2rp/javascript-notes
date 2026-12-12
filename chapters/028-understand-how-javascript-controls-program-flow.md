@@ -307,3 +307,6 @@ The output is 60 and 82. The score 45 is skipped, and the loop stops when it rea
 
 | [Previous: Skip an Iteration with continue](027-skip-an-iteration-with-continue.md) | [Next: Store and Combine Text with JavaScript Strings](029-store-and-combine-text-with-javascript-strings.md) |
 | --- | ---: |
+## References
+
+- [Control flow and error handling](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling)

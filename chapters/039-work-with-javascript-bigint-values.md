@@ -305,3 +305,6 @@ if (totalViews >= milestone) {
 
 | [Previous: Work with JavaScript Bitwise Operators](038-work-with-javascript-bitwise-operators.md) | [Next: Build Reusable JavaScript Functions](040-build-reusable-javascript-functions.md) |
 | --- | ---: |
+## References
+
+- [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt)

@@ -273,3 +273,6 @@ console.log(lowestFourBits);
 
 | [Previous: Use the JavaScript Number Reference](037-use-the-javascript-number-reference.md) | [Next: Work with JavaScript BigInt Values](039-work-with-javascript-bigint-values.md) |
 | --- | ---: |
+## References
+
+- [Bitwise operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators#bitwise_operators)

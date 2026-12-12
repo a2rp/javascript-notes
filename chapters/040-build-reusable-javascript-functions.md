@@ -243,3 +243,6 @@ console.log(discountedPrice(80, 25));
 
 | [Previous: Work with JavaScript BigInt Values](039-work-with-javascript-bigint-values.md) | [Next: Write Your First JavaScript Function](041-write-your-first-javascript-function.md) |
 | --- | ---: |
+## References
+
+- [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
