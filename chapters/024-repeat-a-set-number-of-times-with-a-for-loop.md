@@ -319,3 +319,6 @@ console.log(row); // +++++++
 
 | [Previous: Repeat Actions with JavaScript Loops](023-repeat-actions-with-javascript-loops.md) | [Next: Repeat While a Condition Is True](025-repeat-while-a-condition-is-true.md) |
 | --- | ---: |
+## References
+
+- [for statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)

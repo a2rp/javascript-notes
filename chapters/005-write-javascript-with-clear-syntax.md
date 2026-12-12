@@ -320,3 +320,6 @@ Store a product name, unit price, and quantity in variables. Calculate the subto
 
 | [Previous: Choose How JavaScript Reports Results](004-choose-how-javascript-reports-results.md) | [Next: Understand How JavaScript Runs Statements](006-understand-how-javascript-runs-statements.md) |
 | --- | ---: |
+## References
+
+- [Lexical grammar](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar)

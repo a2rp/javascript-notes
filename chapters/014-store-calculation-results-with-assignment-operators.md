@@ -268,3 +268,6 @@ Start with an empty `let` string. Append a course name, a separator, and a lesso
 
 | [Previous: Calculate with JavaScript Arithmetic Operators](013-calculate-with-javascript-arithmetic-operators.md) | [Next: Compare Values with JavaScript Comparison Operators](015-compare-values-with-javascript-comparison-operators.md) |
 | --- | ---: |
+## References
+
+- [Assignment operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Assignment)

@@ -254,3 +254,6 @@ Write a short script with at least eight comparisons. Include strict equality, l
 
 | [Previous: Store Calculation Results with Assignment Operators](014-store-calculation-results-with-assignment-operators.md) | [Next: Make Decisions with JavaScript if...else](016-make-decisions-with-javascript-if-else.md) |
 | --- | ---: |
+## References
+
+- [Equality comparisons and sameness](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)

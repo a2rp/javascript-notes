@@ -282,3 +282,6 @@ Create a function with a block containing at least four statements. The statemen
 
 | [Previous: Write JavaScript with Clear Syntax](005-write-javascript-with-clear-syntax.md) | [Next: Add Comments That Explain JavaScript Code](007-add-comments-that-explain-javascript-code.md) |
 | --- | ---: |
+## References
+
+- [Statements and declarations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements)

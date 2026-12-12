@@ -265,3 +265,6 @@ Create two external JavaScript files. Let the first define a short welcome messa
 
 | [Previous: Make Web Pages Respond with JavaScript](002-make-web-pages-respond-with-javascript.md) | [Next: Choose How JavaScript Reports Results](004-choose-how-javascript-reports-results.md) |
 | --- | ---: |
+## References
+
+- [The script element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)

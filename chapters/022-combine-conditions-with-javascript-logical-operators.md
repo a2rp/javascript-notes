@@ -284,3 +284,6 @@ Create settings for a nickname, a sound preference, and a result limit. Use `??`
 
 | [Previous: Work with Boolean Values in JavaScript](021-work-with-boolean-values-in-javascript.md) | [Next: Repeat Actions with JavaScript while Loops](023-repeat-actions-with-javascript-while-loops.md) |
 | --- | ---: |
+## References
+
+- [Logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators#logical_operators)

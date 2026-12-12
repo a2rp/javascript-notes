@@ -251,3 +251,6 @@ Create a study card with a title, three key facts, and a print button. The butto
 
 | [Previous: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) | [Next: Write JavaScript with Clear Syntax](005-write-javascript-with-clear-syntax.md) |
 | --- | ---: |
+## References
+
+- [Console API](https://developer.mozilla.org/en-US/docs/Web/API/Console)

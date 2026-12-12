@@ -219,3 +219,6 @@ Use an item count and a cart total to produce a message with the correct singula
 
 | [Previous: Choose an Alternative with JavaScript else](018-choose-an-alternative-with-javascript-else.md) | [Next: Choose Among Options with JavaScript switch](020-choose-among-options-with-javascript-switch.md) |
 | --- | ---: |
+## References
+
+- [Conditional (ternary) operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator)

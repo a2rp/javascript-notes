@@ -294,3 +294,6 @@ console.log(value); // 0
 
 | [Previous: Repeat a Set Number of Times with a for Loop](024-repeat-a-set-number-of-times-with-a-for-loop.md) | [Next: Stop a Loop or Switch with break](026-stop-a-loop-or-switch-with-break.md) |
 | --- | ---: |
+## References
+
+- [while statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while)

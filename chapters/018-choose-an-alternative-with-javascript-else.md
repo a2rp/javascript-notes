@@ -236,3 +236,6 @@ Use an order value and a delivery region. Give free delivery only when the order
 
 | [Previous: Run Code When a Condition Is True with if](017-run-code-when-a-condition-is-true-with-if.md) | [Next: Choose a Value with the JavaScript Ternary Operator](019-choose-a-value-with-the-ternary-operator.md) |
 | --- | ---: |
+## References
+
+- [if...else statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)

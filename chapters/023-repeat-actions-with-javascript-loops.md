@@ -288,3 +288,6 @@ for (let row = 1; row <= 3; row++) {
 
 | [Previous: Combine Conditions with JavaScript Logical Operators](022-combine-conditions-with-javascript-logical-operators.md) | [Next: Repeat a Set Number of Times with a for Loop](024-repeat-a-set-number-of-times-with-a-for-loop.md) |
 | --- | ---: |
+## References
+
+- [Loops and iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)

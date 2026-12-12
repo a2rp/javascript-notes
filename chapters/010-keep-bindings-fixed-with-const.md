@@ -227,3 +227,6 @@ Write a small program with a `const` inside an `if` block. Log the value in the 
 
 | [Previous: Change Variable Values with let](009-change-variable-values-with-let.md) | [Next: Understand JavaScript Data Types](011-understand-javascript-data-types.md) |
 | --- | ---: |
+## References
+
+- [const declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)

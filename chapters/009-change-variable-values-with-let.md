@@ -262,3 +262,6 @@ Start with a script that reads a `let` variable before declaring it, redeclares 
 
 | [Previous: Store Values with JavaScript Variables](008-store-values-with-javascript-variables.md) | [Next: Keep Bindings Fixed with const](010-keep-bindings-fixed-with-const.md) |
 | --- | ---: |
+## References
+
+- [let declaration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)

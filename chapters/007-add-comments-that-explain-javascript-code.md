@@ -204,3 +204,6 @@ Build a small counter that can increase only up to a chosen limit. Add a useful 
 
 | [Previous: Understand How JavaScript Runs Statements](006-understand-how-javascript-runs-statements.md) | [Next: Store Values with JavaScript Variables](008-store-values-with-javascript-variables.md) |
 | --- | ---: |
+## References
+
+- [Lexical grammar: comments](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#comments)

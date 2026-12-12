@@ -317,3 +317,6 @@ Start with a list of poorly named or invalid variables. Rename them with valid l
 
 | [Previous: Add Comments That Explain JavaScript Code](007-add-comments-that-explain-javascript-code.md) | [Next: Change Variable Values with let](009-change-variable-values-with-let.md) |
 | --- | ---: |
+## References
+
+- [Grammar and types: variables](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#variables)

@@ -367,3 +367,6 @@ Create one value of each primitive type and an object containing related course 
 
 | [Previous: Keep Bindings Fixed with const](010-keep-bindings-fixed-with-const.md) | [Next: Combine Values with JavaScript Operators](012-combine-values-with-javascript-operators.md) |
 | --- | ---: |
+## References
+
+- [JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures)

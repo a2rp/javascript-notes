@@ -284,3 +284,6 @@ Create a form that asks for a person's name and favorite topic. On submission, p
 
 | [Previous: Give Web Pages Behavior with JavaScript](001-give-web-pages-behavior-with-javascript.md) | [Next: Connect JavaScript Files to HTML Pages](003-connect-javascript-files-to-html-pages.md) |
 | --- | ---: |
+## References
+
+- [Introduction to events](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events)

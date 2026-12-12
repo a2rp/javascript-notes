@@ -286,3 +286,6 @@ Write one expression with addition, subtraction, multiplication, and division. L
 
 | [Previous: Combine Values with JavaScript Operators](012-combine-values-with-javascript-operators.md) | [Next: Store Calculation Results with Assignment Operators](014-store-calculation-results-with-assignment-operators.md) |
 | --- | ---: |
+## References
+
+- [Arithmetic operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators#arithmetic_operators)

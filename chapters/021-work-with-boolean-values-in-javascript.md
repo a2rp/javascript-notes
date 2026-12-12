@@ -285,3 +285,6 @@ Create a number of tickets and a boolean for whether sales are open. Print `Avai
 
 | [Previous: Choose Among Options with JavaScript switch](020-choose-among-options-with-javascript-switch.md) | [Next: Combine Conditions with JavaScript Logical Operators](022-combine-conditions-with-javascript-logical-operators.md) |
 | --- | ---: |
+## References
+
+- [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)

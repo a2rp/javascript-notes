@@ -291,3 +291,6 @@ Write a program that calculates two numbers, then joins a number with a text lab
 
 | [Previous: Understand JavaScript Data Types](011-understand-javascript-data-types.md) | [Next: Calculate with JavaScript Arithmetic Operators](013-calculate-with-javascript-arithmetic-operators.md) |
 | --- | ---: |
+## References
+
+- [Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)

@@ -163,3 +163,6 @@ Build a small page with a title, short description, and one interactive control.
 
 | [All chapters](./) | [Next: Make Web Pages Respond with JavaScript](002-make-web-pages-respond-with-javascript.md) |
 | --- | ---: |
+## References
+
+- [JavaScript overview](https://developer.mozilla.org/en-US/docs/Web/JavaScript)

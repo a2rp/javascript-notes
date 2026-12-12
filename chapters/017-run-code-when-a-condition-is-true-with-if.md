@@ -245,3 +245,6 @@ Choose two requirements for an action. Write one version using nested `if` state
 
 | [Previous: Make Decisions with JavaScript Conditionals](016-make-decisions-with-javascript-conditionals.md) | [Next: Choose an Alternative with JavaScript else](018-choose-an-alternative-with-javascript-else.md) |
 | --- | ---: |
+## References
+
+- [if...else statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)

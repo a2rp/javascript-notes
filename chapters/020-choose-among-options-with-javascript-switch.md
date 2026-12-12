@@ -277,3 +277,6 @@ Use notification categories such as `"message"`, `"mention"`, `"reaction"`, and 
 
 | [Previous: Choose a Value with the JavaScript Ternary Operator](019-choose-a-value-with-the-ternary-operator.md) | [Next: Work with Boolean Values in JavaScript](021-work-with-boolean-values-in-javascript.md) |
 | --- | ---: |
+## References
+
+- [switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)
