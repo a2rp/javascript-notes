@@ -100,3 +100,6 @@ An aborted request resolves from this helper with `null`; other failures remain 
 
 | [Previous: Debug Asynchronous JavaScript](232-debug-asynchronous-javascript.md) | [Next: Move CPU Work to a Web Worker](234-move-cpu-work-to-a-web-worker.md) |
 | --- | ---: |
+## References
+
+- [AbortController](https://developer.mozilla.org/en-US/docs/Web/API/AbortController)

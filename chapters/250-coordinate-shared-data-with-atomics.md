@@ -72,3 +72,6 @@ Only the agent that changes the flag from 0 to 1 sees the previous value `0` and
 
 | [Previous: Read Binary Values with DataView](249-read-binary-values-with-dataview.md) | [Next: Navigate the Document with the DOM](251-navigate-the-document-with-the-dom.md) |
 | --- | ---: |
+## References
+
+- [Atomics](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics)

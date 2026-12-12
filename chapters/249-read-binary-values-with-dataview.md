@@ -83,3 +83,6 @@ The six-byte record contains the float in bytes 0 to 3 and the count in bytes 4 
 
 | [Previous: Share Bytes with an ArrayBuffer](248-share-bytes-with-an-arraybuffer.md) | [Next: Coordinate Shared Data with Atomics](250-coordinate-shared-data-with-atomics.md) |
 | --- | ---: |
+## References
+
+- [DataView](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DataView)

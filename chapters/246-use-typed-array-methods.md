@@ -73,3 +73,6 @@ The original becomes `[1, 20, 3, 4]`, while the independent copy is `[20, 3]`.
 
 | [Previous: Store Numeric Data in Typed Arrays](245-store-numeric-data-in-typed-arrays.md) | [Next: Look Up Typed Array Types](247-look-up-typed-array-types.md) |
 | --- | ---: |
+## References
+
+- [TypedArray methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray)

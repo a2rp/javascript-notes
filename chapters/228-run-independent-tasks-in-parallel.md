@@ -95,3 +95,6 @@ The result is `["A", "B failed"]`.
 
 | [Previous: Write Promise-Based Functions with async](227-write-promise-based-functions-with-async.md) | [Next: Trace Work Through the Event Loop](229-trace-work-through-the-event-loop.md) |
 | --- | ---: |
+## References
+
+- [Promise.all()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all)

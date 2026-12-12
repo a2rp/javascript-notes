@@ -83,3 +83,6 @@ This delays the module request until `loadReports` runs and keeps the page infor
 
 | [Previous: Group Imports in a Namespace](239-group-imports-in-a-namespace.md) | [Next: Explore JavaScript Metaprogramming](241-explore-javascript-metaprogramming.md) |
 | --- | ---: |
+## References
+
+- [Dynamic import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import)

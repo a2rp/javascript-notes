@@ -79,3 +79,6 @@ The result is `Modules are reusable.`
 
 | [Previous: Use the Promise Reference](235-use-the-promise-reference.md) | [Next: Export Values from a Module](237-export-values-from-a-module.md) |
 | --- | ---: |
+## References
+
+- [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)

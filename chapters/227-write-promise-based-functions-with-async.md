@@ -110,3 +110,6 @@ It first prints `Status check finished`, then `Ready`.
 
 | [Previous: Represent Completion with Promises](226-represent-completion-with-promises.md) | [Next: Run Independent Tasks in Parallel](228-run-independent-tasks-in-parallel.md) |
 | --- | ---: |
+## References
+
+- [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)

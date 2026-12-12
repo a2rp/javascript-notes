@@ -95,3 +95,6 @@ The result is `[10, 20, 30]`.
 
 | [Previous: Request Data with Fetch](230-request-data-with-fetch.md) | [Next: Debug Asynchronous JavaScript](232-debug-asynchronous-javascript.md) |
 | --- | ---: |
+## References
+
+- [Using promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)

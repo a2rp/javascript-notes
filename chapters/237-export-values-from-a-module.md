@@ -91,3 +91,6 @@ Another module can import the named helpers and default string using the appropr
 
 | [Previous: Organize Code with JavaScript Modules](236-organize-code-with-javascript-modules.md) | [Next: Import Values from a Module](238-import-values-from-a-module.md) |
 | --- | ---: |
+## References
+
+- [export](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/export)

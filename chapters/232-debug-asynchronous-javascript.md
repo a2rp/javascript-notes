@@ -90,3 +90,6 @@ The function preserves the original rejection after logging enough context for d
 
 | [Previous: Avoid Common Asynchronous Mistakes](231-avoid-common-asynchronous-mistakes.md) | [Next: Cancel Requests with AbortController](233-cancel-requests-with-abortcontroller.md) |
 | --- | ---: |
+## References
+
+- [Debug asynchronous JavaScript](https://developer.chrome.com/docs/devtools/javascript/)

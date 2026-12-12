@@ -68,3 +68,6 @@ If the module exports `add` and `multiply`, the result is `22`.
 
 | [Previous: Import Values from a Module](238-import-values-from-a-module.md) | [Next: Load Modules When Needed](240-load-modules-when-needed.md) |
 | --- | ---: |
+## References
+
+- [import * as syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#importing_defaults)

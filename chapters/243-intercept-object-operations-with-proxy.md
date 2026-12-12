@@ -100,3 +100,6 @@ The counter becomes `1`; a decimal assignment throws a `TypeError`.
 
 | [Previous: Inspect Objects with Reflect](242-inspect-objects-with-reflect.md) | [Next: Review the Metaprogramming Reference](244-review-the-metaprogramming-reference.md) |
 | --- | ---: |
+## References
+
+- [Proxy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy)

@@ -81,3 +81,6 @@ The printed array is `["sync", "microtask", "timer"]`.
 
 | [Previous: Run Independent Tasks in Parallel](228-run-independent-tasks-in-parallel.md) | [Next: Request Data with Fetch](230-request-data-with-fetch.md) |
 | --- | ---: |
+## References
+
+- [Event loop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model)

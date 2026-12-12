@@ -100,3 +100,6 @@ The caller always receives a Promise that fulfills with either the message or th
 
 | [Previous: Trace Work Through the Event Loop](229-trace-work-through-the-event-loop.md) | [Next: Avoid Common Asynchronous Mistakes](231-avoid-common-asynchronous-mistakes.md) |
 | --- | ---: |
+## References
+
+- [Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)

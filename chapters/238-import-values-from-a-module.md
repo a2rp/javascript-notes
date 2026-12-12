@@ -77,3 +77,6 @@ If the module exports `"Time tools"` as default and `toMinutes(3)` returns `180`
 
 | [Previous: Export Values from a Module](237-export-values-from-a-module.md) | [Next: Group Imports in a Namespace](239-group-imports-in-a-namespace.md) |
 | --- | ---: |
+## References
+
+- [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)

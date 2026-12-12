@@ -74,3 +74,6 @@ The view has eight elements and the buffer uses sixteen bytes.
 
 | [Previous: Look Up Typed Array Types](247-look-up-typed-array-types.md) | [Next: Read Binary Values with DataView](249-read-binary-values-with-dataview.md) |
 | --- | ---: |
+## References
+
+- [ArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer)

@@ -106,3 +106,6 @@ The proxy accepts a nonblank name and continues to behave like an ordinary objec
 
 | [Previous: Load Modules When Needed](240-load-modules-when-needed.md) | [Next: Inspect Objects with Reflect](242-inspect-objects-with-reflect.md) |
 | --- | ---: |
+## References
+
+- [Meta programming](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Meta_programming)

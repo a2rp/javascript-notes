@@ -95,3 +95,6 @@ It fulfills with `Noor`.
 
 | [Previous: Schedule Future Work with Callbacks](225-schedule-future-work-with-callbacks.md) | [Next: Write Promise-Based Functions with async](227-write-promise-based-functions-with-async.md) |
 | --- | ---: |
+## References
+
+- [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)

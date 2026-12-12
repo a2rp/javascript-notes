@@ -69,3 +69,6 @@ The average is `7`.
 
 | [Previous: Review the Metaprogramming Reference](244-review-the-metaprogramming-reference.md) | [Next: Use Typed Array Methods](246-use-typed-array-methods.md) |
 | --- | ---: |
+## References
+
+- [Typed arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Typed_arrays)

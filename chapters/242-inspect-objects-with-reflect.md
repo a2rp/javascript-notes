@@ -90,3 +90,6 @@ The outputs are `3` and `0`.
 
 | [Previous: Explore JavaScript Metaprogramming](241-explore-javascript-metaprogramming.md) | [Next: Intercept Object Operations with Proxy](243-intercept-object-operations-with-proxy.md) |
 | --- | ---: |
+## References
+
+- [Reflect](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Reflect)

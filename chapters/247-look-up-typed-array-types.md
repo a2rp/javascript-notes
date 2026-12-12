@@ -72,3 +72,6 @@ The total is `465`; the three 16-bit elements use six bytes.
 
 | [Previous: Use Typed Array Methods](246-use-typed-array-methods.md) | [Next: Share Bytes with an ArrayBuffer](248-share-bytes-with-an-arraybuffer.md) |
 | --- | ---: |
+## References
+
+- [TypedArray reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray)

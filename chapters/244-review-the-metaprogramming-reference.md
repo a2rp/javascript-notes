@@ -84,3 +84,6 @@ The handler logs the change and the target receives the new theme.
 
 | [Previous: Intercept Object Operations with Proxy](243-intercept-object-operations-with-proxy.md) | [Next: Store Numeric Data in Typed Arrays](245-store-numeric-data-in-typed-arrays.md) |
 | --- | ---: |
+## References
+
+- [Meta programming reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Meta_programming)

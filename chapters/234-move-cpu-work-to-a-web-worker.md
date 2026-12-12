@@ -94,3 +94,6 @@ The helper resolves with the message data. A production helper should also defin
 
 | [Previous: Cancel Requests with AbortController](233-cancel-requests-with-abortcontroller.md) | [Next: Use the Promise Reference](235-use-the-promise-reference.md) |
 | --- | ---: |
+## References
+
+- [Web Workers API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API)
