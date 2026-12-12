@@ -63,3 +63,6 @@ query.addEventListener("keydown", (event) => {
 | Previous | Next |
 | --- | --- |
 | [Respond to Mouse Events](147-respond-to-mouse-events.md) | [Respond to Page Load Events](149-respond-to-page-load-events.md) |
+## References
+
+- [Keyboard events](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent)

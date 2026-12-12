@@ -73,3 +73,6 @@ The spread copy keeps the original `milestones` array in its original order whil
 | Previous | Next |
 | --- | --- |
 | [Build a Form with Friendly Validation](135-build-a-form-with-friendly-validation.md) | [Connect JavaScript to the Browser Document](137-connect-javascript-to-the-browser-document.md) |
+## References
+
+- [JavaScript history](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction#javascript_history)

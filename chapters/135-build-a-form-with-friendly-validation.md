@@ -103,3 +103,6 @@ Because the checkbox is `required`, `checkValidity()` prevents submission until 
 | Previous | Next |
 | --- | --- |
 | [Build an Accessible Modal Dialog](134-build-an-accessible-modal-dialog.md) | [Trace JavaScript Project History](136-trace-javascript-project-history.md) |
+## References
+
+- [Constraint validation](https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation)

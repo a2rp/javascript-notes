@@ -102,3 +102,6 @@ password.addEventListener("input", () => {
 | Previous | Next |
 | --- | --- |
 | [Change Page Styles with JavaScript](141-change-page-styles-with-javascript.md) | [Animate an Element with JavaScript](143-animate-an-element-with-javascript.md) |
+## References
+
+- [HTMLInputElement.checkValidity()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/checkValidity)

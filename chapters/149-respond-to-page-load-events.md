@@ -78,3 +78,6 @@ if (document.readyState === "loading") {
 | Previous | Next |
 | --- | --- |
 | [Respond to Keyboard Events](148-respond-to-keyboard-events.md) | [Manage Event Handlers](150-manage-event-handlers.md) |
+## References
+
+- [DOMContentLoaded event](https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event)

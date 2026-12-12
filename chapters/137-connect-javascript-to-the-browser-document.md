@@ -77,3 +77,6 @@ if (pageSummary) pageSummary.textContent = "The western path is open.";
 | Previous | Next |
 | --- | --- |
 | [Trace JavaScript Project History](136-trace-javascript-project-history.md) | [Use the Browser DOM API](138-use-the-browser-dom-api.md) |
+## References
+
+- [Document](https://developer.mozilla.org/en-US/docs/Web/API/Document)

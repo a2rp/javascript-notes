@@ -83,3 +83,6 @@ announceButton.addEventListener("click", (event) => {
 | Previous | Next |
 | --- | --- |
 | [Use Common DOM Element Properties and Methods](145-use-common-dom-element-properties-and-methods.md) | [Respond to Mouse Events](147-respond-to-mouse-events.md) |
+## References
+
+- [Event](https://developer.mozilla.org/en-US/docs/Web/API/Event)

@@ -84,3 +84,6 @@ console.log(`Selected settings: ${checkedCount}`);
 | Previous | Next |
 | --- | --- |
 | [Use the Browser DOM API](138-use-the-browser-dom-api.md) | [Change Page Content Safely](140-change-page-content-safely.md) |
+## References
+
+- [Document.querySelector()](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)

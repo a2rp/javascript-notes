@@ -88,3 +88,6 @@ addButton.addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Connect JavaScript to the Browser Document](137-connect-javascript-to-the-browser-document.md) | [Select Browser DOM Elements](139-select-browser-dom-elements.md) |
+## References
+
+- [DOM API](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)

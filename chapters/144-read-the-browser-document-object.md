@@ -82,3 +82,6 @@ console.log(`Forms: ${document.forms.length}`);
 | Previous | Next |
 | --- | --- |
 | [Animate an Element with JavaScript](143-animate-an-element-with-javascript.md) | [Use Common DOM Element Properties and Methods](145-use-common-dom-element-properties-and-methods.md) |
+## References
+
+- [Document interface](https://developer.mozilla.org/en-US/docs/Web/API/Document)

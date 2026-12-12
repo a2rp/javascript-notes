@@ -81,3 +81,6 @@ console.log(`${settings.class}: ${settings.default}`); // notice: Saved
 | Previous | Next |
 | --- | --- |
 | [Navigate the JavaScript Statements Reference](127-navigate-the-javascript-statements-reference.md) | [Choose JavaScript Operators](129-choose-javascript-operators.md) |
+## References
+
+- [Lexical grammar: keywords](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#keywords)

@@ -107,3 +107,6 @@ Place the button with the other controls and add its listener after selecting it
 | Previous | Next |
 | --- | --- |
 | [Understand JavaScript Operator Precedence](130-understand-javascript-operator-precedence.md) | [Build a Button Event Lab](132-build-a-button-event-lab.md) |
+## References
+
+- [EventTarget.addEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)

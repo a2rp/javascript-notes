@@ -110,3 +110,6 @@ Add this listener beside the existing delegated click listener.
 | Previous | Next |
 | --- | --- |
 | [Build a Click Counter](131-build-a-click-counter.md) | [Build a Personal Task List](133-build-a-personal-task-list.md) |
+## References
+
+- [Event reference](https://developer.mozilla.org/en-US/docs/Web/Events)

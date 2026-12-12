@@ -95,3 +95,6 @@ themeButton.addEventListener("click", () => {
 | Previous | Next |
 | --- | --- |
 | [Change Page Content Safely](140-change-page-content-safely.md) | [Validate Form Values with JavaScript](142-validate-form-values-with-javascript.md) |
+## References
+
+- [HTMLElement.style](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/style)

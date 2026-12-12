@@ -97,3 +97,6 @@ document.querySelector("#cards").addEventListener("click", (event) => {
 | Previous | Next |
 | --- | --- |
 | [Read the Browser Document Object](144-read-the-browser-document-object.md) | [Understand Browser Events](146-understand-browser-events.md) |
+## References
+
+- [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)

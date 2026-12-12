@@ -97,3 +97,6 @@ console.log(finalPrice(100, 0.1, 0.05)); // 94.5
 | Previous | Next |
 | --- | --- |
 | [Choose JavaScript Operators](129-choose-javascript-operators.md) | [Build a Click Counter](131-build-a-click-counter.md) |
+## References
+
+- [Operator precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_precedence)

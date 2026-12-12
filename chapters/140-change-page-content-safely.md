@@ -89,3 +89,6 @@ renderResults(["Harbor", "<script>not markup</script>"], document.querySelector(
 | Previous | Next |
 | --- | --- |
 | [Select Browser DOM Elements](139-select-browser-dom-elements.md) | [Change Page Styles with JavaScript](141-change-page-styles-with-javascript.md) |
+## References
+
+- [Node.textContent](https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent)

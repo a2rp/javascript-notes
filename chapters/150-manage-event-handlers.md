@@ -68,3 +68,6 @@ toggleButton.removeEventListener("click", reportClick);
 | Previous | Next |
 | --- | --- |
 | [Respond to Page Load Events](149-respond-to-page-load-events.md) | [Connect DOM Events to Elements](151-connect-dom-events-to-elements.md) |
+## References
+
+- [EventTarget.addEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)

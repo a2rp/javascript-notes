@@ -67,3 +67,6 @@ console.log(seconds); // [60, 300, 720]
 | Previous | Next |
 | --- | --- |
 | [Improve JavaScript Performance Thoughtfully](125-improve-javascript-performance-thoughtfully.md) | [Navigate the JavaScript Statements Reference](127-navigate-the-javascript-statements-reference.md) |
+## References
+
+- [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)

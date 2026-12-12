@@ -91,3 +91,6 @@ console.log(priceAfterDiscount(10, 3, 0.2)); // 24
 | Previous | Next |
 | --- | --- |
 | [Avoid Reserved Words as Identifiers](128-avoid-reserved-words-as-identifiers.md) | [Understand JavaScript Operator Precedence](130-understand-javascript-operator-precedence.md) |
+## References
+
+- [Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators)

@@ -92,3 +92,6 @@ The dialog element itself is the backdrop click target when the user clicks outs
 | Previous | Next |
 | --- | --- |
 | [Build a Personal Task List](133-build-a-personal-task-list.md) | [Build a Form with Friendly Validation](135-build-a-form-with-friendly-validation.md) |
+## References
+
+- [HTML dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog)

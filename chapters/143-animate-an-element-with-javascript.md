@@ -112,3 +112,6 @@ The same toggle alternates between the starting and moved positions. Keep only o
 | Previous | Next |
 | --- | --- |
 | [Validate Form Values with JavaScript](142-validate-form-values-with-javascript.md) | [Read the Browser Document Object](144-read-the-browser-document-object.md) |
+## References
+
+- [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)

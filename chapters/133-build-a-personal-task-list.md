@@ -132,3 +132,6 @@ For example, with three tasks and one completed task, the status reads `3 tasks,
 | Previous | Next |
 | --- | --- |
 | [Build a Button Event Lab](132-build-a-button-event-lab.md) | [Build an Accessible Modal Dialog](134-build-an-accessible-modal-dialog.md) |
+## References
+
+- [Document.createElement()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement)

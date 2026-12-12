@@ -69,3 +69,6 @@ trackingArea.addEventListener("mousemove", (event) => {
 | Previous | Next |
 | --- | --- |
 | [Understand Browser Events](146-understand-browser-events.md) | [Respond to Keyboard Events](148-respond-to-keyboard-events.md) |
+## References
+
+- [Mouse events](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent)
