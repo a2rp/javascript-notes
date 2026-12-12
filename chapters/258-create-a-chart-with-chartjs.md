@@ -88,3 +88,6 @@ The chart redraws with a score of five for category B.
 
 | [Previous: Build an Interactive Plot with Plotly](257-build-an-interactive-plot-with-plotly.md) | [Next: Display Data with Google Charts](259-display-data-with-google-charts.md) |
 | --- | ---: |
+## References
+
+- [Chart.js documentation](https://www.chartjs.org/docs/latest/)

@@ -83,3 +83,6 @@ The grouped bars compare two named data series for each category.
 
 | [Previous: Draw with the Canvas API](256-draw-with-the-canvas-api.md) | [Next: Create a Chart with Chart.js](258-create-a-chart-with-chartjs.md) |
 | --- | ---: |
+## References
+
+- [Plotly JavaScript documentation](https://plotly.com/javascript/)

@@ -75,3 +75,6 @@ Each button in the static snapshot is disabled.
 
 | [Previous: Read an HTMLCollection](253-read-an-htmlcollection.md) | [Next: Draw Data with Browser Graphics](255-draw-data-with-browser-graphics.md) |
 | --- | ---: |
+## References
+
+- [NodeList](https://developer.mozilla.org/en-US/docs/Web/API/NodeList)

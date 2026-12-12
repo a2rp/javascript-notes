@@ -67,3 +67,6 @@ The summary can be displayed beside a visual chart for users who do not rely on 
 
 | [Previous: Read a NodeList](254-read-a-nodelist.md) | [Next: Draw with the Canvas API](256-draw-with-the-canvas-api.md) |
 | --- | ---: |
+## References
+
+- [Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)

@@ -65,3 +65,6 @@ The class is present only while the field is empty. CSS controls how that state 
 
 | [Previous: Read and Update jQuery Elements](272-read-and-update-jquery-elements.md) | [Next: Change the DOM with jQuery](274-change-the-dom-with-jquery.md) |
 | --- | ---: |
+## References
+
+- [jQuery CSS methods](https://api.jquery.com/category/css/)

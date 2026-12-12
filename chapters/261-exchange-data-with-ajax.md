@@ -79,3 +79,6 @@ The user sees a useful message for both successful and failed requests.
 
 | [Previous: Build Data Visualizations with D3](260-build-data-visualizations-with-d3.md) | [Next: Understand HTTP Requests](262-understand-http-requests.md) |
 | --- | ---: |
+## References
+
+- [AJAX](https://developer.mozilla.org/en-US/docs/Glossary/AJAX)

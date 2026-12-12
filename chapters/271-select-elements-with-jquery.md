@@ -72,3 +72,6 @@ The selector finds current list items and the method adds the class to each matc
 
 | [Previous: Build Small AJAX Examples](270-build-small-ajax-examples.md) | [Next: Read and Update jQuery Elements](272-read-and-update-jquery-elements.md) |
 | --- | ---: |
+## References
+
+- [jQuery selectors](https://api.jquery.com/category/selectors/)

@@ -81,3 +81,6 @@ Every list item is created as a node and filled with plain text.
 
 | [Previous: Navigate the Document with the DOM](251-navigate-the-document-with-the-dom.md) | [Next: Read an HTMLCollection](253-read-an-htmlcollection.md) |
 | --- | ---: |
+## References
+
+- [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node)

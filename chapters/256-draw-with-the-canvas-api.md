@@ -83,3 +83,6 @@ The bars use a common baseline and scale so their heights can be compared.
 
 | [Previous: Draw Data with Browser Graphics](255-draw-data-with-browser-graphics.md) | [Next: Build an Interactive Plot with Plotly](257-build-an-interactive-plot-with-plotly.md) |
 | --- | ---: |
+## References
+
+- [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)

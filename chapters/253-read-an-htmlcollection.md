@@ -75,3 +75,6 @@ The snapshot keeps iteration stable even if the live collection would change dur
 
 | [Previous: Work with DOM Nodes](252-work-with-dom-nodes.md) | [Next: Read a NodeList](254-read-a-nodelist.md) |
 | --- | ---: |
+## References
+
+- [HTMLCollection](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCollection)

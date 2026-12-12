@@ -95,3 +95,6 @@ Callers can use `.then` and `.catch` to process the parsed result or error.
 
 | [Previous: Send an XMLHttpRequest](263-send-an-xmlhttprequest.md) | [Next: Read XML from a Request](265-read-xml-from-a-request.md) |
 | --- | ---: |
+## References
+
+- [XMLHttpRequest: handling response](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Using_XMLHttpRequest)

@@ -73,3 +73,6 @@ The loop selects each card heading and assigns a plain text label.
 
 | [Previous: Coordinate Shared Data with Atomics](250-coordinate-shared-data-with-atomics.md) | [Next: Work with DOM Nodes](252-work-with-dom-nodes.md) |
 | --- | ---: |
+## References
+
+- [DOM introduction](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)

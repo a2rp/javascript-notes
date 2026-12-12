@@ -64,3 +64,6 @@ Delegation on the list also handles remove buttons added later.
 
 | [Previous: Change Styles with jQuery](273-change-styles-with-jquery.md) | [Next: Understand JSONP](275-understand-jsonp.md) |
 | --- | ---: |
+## References
+
+- [jQuery DOM insertion](https://api.jquery.com/category/manipulation/dom-insertion-inside/)

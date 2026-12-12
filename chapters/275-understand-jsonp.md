@@ -89,3 +89,6 @@ This pattern handles timeout and load errors, but it still executes third-party 
 
 | [Previous: Change the DOM with jQuery](274-change-the-dom-with-jquery.md) | [Next: Practice with JavaScript Examples](276-practice-with-javascript-examples.md) |
 | --- | ---: |
+## References
+
+- [JSONP](https://developer.mozilla.org/en-US/docs/Glossary/JSONP)

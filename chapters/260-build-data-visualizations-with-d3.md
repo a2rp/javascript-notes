@@ -109,3 +109,6 @@ Each data record creates one group with a label and a bar whose length reflects 
 
 | [Previous: Display Data with Google Charts](259-display-data-with-google-charts.md) | [Next: Exchange Data with AJAX](261-exchange-data-with-ajax.md) |
 | --- | ---: |
+## References
+
+- [D3 documentation](https://d3js.org/)

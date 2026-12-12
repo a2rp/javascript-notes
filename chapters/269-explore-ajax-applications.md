@@ -94,3 +94,6 @@ The badge shows the returned count or a clear fallback marker.
 
 | [Previous: Retrieve Database Data through an Endpoint](268-retrieve-database-data-through-an-endpoint.md) | [Next: Build Small AJAX Examples](270-build-small-ajax-examples.md) |
 | --- | ---: |
+## References
+
+- [AJAX guide](https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX)

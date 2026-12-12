@@ -92,3 +92,6 @@ The chart is created after loading and draws the three labeled shares.
 
 | [Previous: Create a Chart with Chart.js](258-create-a-chart-with-chartjs.md) | [Next: Build Data Visualizations with D3](260-build-data-visualizations-with-d3.md) |
 | --- | ---: |
+## References
+
+- [Google Charts documentation](https://developers.google.com/chart)

@@ -66,3 +66,6 @@ The code checks the HTTP status before parsing the JSON body.
 
 | [Previous: Exchange Data with AJAX](261-exchange-data-with-ajax.md) | [Next: Send an XMLHttpRequest](263-send-an-xmlhttprequest.md) |
 | --- | ---: |
+## References
+
+- [HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)

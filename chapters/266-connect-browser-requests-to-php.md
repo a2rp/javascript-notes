@@ -84,3 +84,6 @@ The endpoint must read and validate the JSON request body before returning its r
 
 | [Previous: Read XML from a Request](265-read-xml-from-a-request.md) | [Next: Connect Browser Requests to ASP](267-connect-browser-requests-to-asp.md) |
 | --- | ---: |
+## References
+
+- [PHP manual: handling forms](https://www.php.net/manual/en/tutorial.forms.php)

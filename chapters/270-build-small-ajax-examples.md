@@ -101,3 +101,6 @@ The code covers success, empty results, and failure without inserting untrusted 
 
 | [Previous: Explore AJAX Applications](269-explore-ajax-applications.md) | [Next: Select Elements with jQuery](271-select-elements-with-jquery.md) |
 | --- | ---: |
+## References
+
+- [Using Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)

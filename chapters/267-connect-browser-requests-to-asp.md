@@ -74,3 +74,6 @@ Both a negative readiness value and a failed request produce a clear message.
 
 | [Previous: Connect Browser Requests to PHP](266-connect-browser-requests-to-php.md) | [Next: Retrieve Database Data through an Endpoint](268-retrieve-database-data-through-an-endpoint.md) |
 | --- | ---: |
+## References
+
+- [ASP.NET Core web APIs](https://learn.microsoft.com/en-us/aspnet/core/web-api/)

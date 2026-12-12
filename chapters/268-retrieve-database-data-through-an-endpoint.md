@@ -87,3 +87,6 @@ The function handles loading, success, empty results, and request failure.
 
 | [Previous: Connect Browser Requests to ASP](267-connect-browser-requests-to-asp.md) | [Next: Explore AJAX Applications](269-explore-ajax-applications.md) |
 | --- | ---: |
+## References
+
+- [ASP.NET Core Web API and data](https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api)

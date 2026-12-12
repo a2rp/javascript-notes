@@ -67,3 +67,6 @@ The handler prevents navigation, reads the form field, and safely updates the re
 
 | [Previous: Select Elements with jQuery](271-select-elements-with-jquery.md) | [Next: Change Styles with jQuery](273-change-styles-with-jquery.md) |
 | --- | ---: |
+## References
+
+- [jQuery manipulation](https://api.jquery.com/category/manipulation/)

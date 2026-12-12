@@ -84,3 +84,6 @@ Each title becomes plain text inside a newly created list item.
 
 | [Previous: Handle XMLHttpRequest Responses](264-handle-xmlhttprequest-responses.md) | [Next: Connect Browser Requests to PHP](266-connect-browser-requests-to-php.md) |
 | --- | ---: |
+## References
+
+- [XML introduction](https://developer.mozilla.org/en-US/docs/Web/XML)

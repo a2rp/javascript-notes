@@ -83,3 +83,6 @@ The example handles both HTTP failure statuses and network errors.
 
 | [Previous: Understand HTTP Requests](262-understand-http-requests.md) | [Next: Handle XMLHttpRequest Responses](264-handle-xmlhttprequest-responses.md) |
 | --- | ---: |
+## References
+
+- [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
